@@ -3,7 +3,7 @@
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
-$helanak_announcement = get_theme_mod( 'helanak_announcement_text', __( 'Little discoveries for every stage of growing up', 'wp-helanak-kids-theme' ) );
+$helanak_announcement = helanak_content_text( 'announcement', get_theme_mod( 'helanak_announcement_text', __( 'Little discoveries for every stage of growing up', 'wp-helanak-kids-theme' ) ) );
 ?><!DOCTYPE html>
 <html <?php language_attributes(); ?>>
 <head>
@@ -25,7 +25,7 @@ $helanak_announcement = get_theme_mod( 'helanak_announcement_text', __( 'Little 
 			<?php if ( has_custom_logo() ) : ?>
 				<?php the_custom_logo(); ?>
 			<?php else : ?>
-				<a href="<?php echo esc_url( add_query_arg( 'lang', helanak_current_lang(), home_url( '/' ) ) ); ?>" rel="home"><span class="helanak-logo__mark" aria-hidden="true">H</span><span class="helanak-logo__name"><?php echo esc_html( get_bloginfo( 'name' ) ); ?></span></a>
+				<a href="<?php echo esc_url( add_query_arg( 'lang', helanak_current_lang(), home_url( '/' ) ) ); ?>" rel="home" aria-label="<?php echo esc_attr( get_bloginfo( 'name' ) ); ?>"><img class="helanak-logo__symbol" src="<?php echo esc_url( Helanak_Theme_Branding::asset( 'helanak-symbol.svg' ) ); ?>" width="510" height="338" alt="" aria-hidden="true" decoding="async"><span class="helanak-logo__name"><?php echo esc_html( Helanak_Theme_Branding::name() ); ?></span></a>
 			<?php endif; ?>
 		</div>
 		<nav class="helanak-nav helanak-nav--desktop" aria-label="<?php esc_attr_e( 'Primary', 'wp-helanak-kids-theme' ); ?>"><?php wp_nav_menu( array( 'theme_location' => 'primary', 'container' => false, 'menu_id' => 'helanak-primary-menu', 'menu_class' => 'helanak-menu', 'fallback_cb' => 'helanak_primary_menu_fallback' ) ); ?></nav>

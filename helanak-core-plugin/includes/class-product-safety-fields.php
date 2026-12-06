@@ -105,12 +105,16 @@ class Helanak_Core_Product_Safety_Fields {
 		$choking_hazard = 'yes' === get_post_meta( $product_id, self::META_CHOKING_HAZARD, true );
 		$choking_text   = get_post_meta( $product_id, self::META_CHOKING_TEXT, true );
 
-		return array(
+		$data = array(
 			'age_suitability' => (string) get_post_meta( $product_id, self::META_AGE_SUITABILITY, true ),
 			'choking_hazard'  => $choking_hazard,
 			'choking_text'    => $choking_text ?: __( 'WARNING: Choking hazard — small parts. Not suitable for children under 3 years.', 'helanak-core' ),
 			'certification'   => (string) get_post_meta( $product_id, self::META_CERTIFICATION, true ),
 		);
+		foreach ( array( 'age_suitability' => 'age_suitability', 'choking_text' => 'choking_text', 'certification' => 'certification' ) as $key => $field ) {
+			$data[ $key ] = Helanak_Core_Content_Translations::post_value( $product_id, $field, $data[ $key ] );
+		}
+		return $data;
 	}
 
 	/**

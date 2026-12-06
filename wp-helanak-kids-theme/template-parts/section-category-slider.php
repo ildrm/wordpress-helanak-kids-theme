@@ -26,7 +26,7 @@ $helanak_shop_permalink = function_exists( 'wc_get_page_id' ) ? get_permalink( w
 <section class="helanak-section" id="helanak-category-slider" data-helanak-category-carousel data-helanak-section="category_slider"<?php helanak_section_hidden_attr( 'category_slider' ); ?>>
 	<div class="helanak-container">
 		<div class="helanak-section__head">
-			<h2><?php esc_html_e( 'Shop by category', 'wp-helanak-kids-theme' ); ?></h2>
+			<h2><?php echo esc_html( helanak_content_text( 'copy_492510e993', __( 'Shop by category', 'wp-helanak-kids-theme' ) ) ); ?></h2>
 			<?php if ( $helanak_cats ) : ?>
 				<div class="helanak-section__head-actions">
 					<a class="helanak-section__see-all" href="<?php echo esc_url( $helanak_shop_permalink ); ?>"><?php esc_html_e( 'See all →', 'wp-helanak-kids-theme' ); ?></a>

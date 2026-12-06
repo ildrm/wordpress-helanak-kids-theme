@@ -54,6 +54,11 @@ class Helanak_Single_Product_Hooks {
 			);
 			if ( $image_id && ! isset( $images[ $image_id ] ) ) {
 				$images[ $image_id ] = wc_get_product_attachment_props( $image_id );
+				if ( class_exists( 'Helanak_Core_Content_Translations' ) ) {
+					foreach ( array( 'alt', 'title', 'caption' ) as $field ) {
+						$images[ $image_id ][ $field ] = Helanak_Core_Content_Translations::post_value( $image_id, $field, $images[ $image_id ][ $field ] );
+					}
+				}
 			}
 		}
 		if ( ! $images ) {

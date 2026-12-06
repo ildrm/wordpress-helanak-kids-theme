@@ -13,7 +13,17 @@ if ( ! defined( 'ABSPATH' ) ) {
 	</div>
 	<div class="helanak-container">
 		<nav class="helanak-nav helanak-nav--footer" aria-label="<?php esc_attr_e( 'Footer', 'wp-helanak-kids-theme' ); ?>"><?php wp_nav_menu( array( 'theme_location' => 'footer', 'container' => false, 'menu_id' => 'helanak-footer-menu', 'menu_class' => 'helanak-menu', 'fallback_cb' => 'helanak_primary_menu_fallback' ) ); ?></nav>
-		<div class="helanak-footer-trust">
+		<div class="helanak-footer-identity">
+			<?php
+			$helanak_tagline = helanak_content_text( 'brand_tagline', __( "Life's Sweetest Beginning", 'wp-helanak-kids-theme' ) );
+			// Keep the supplied English lockup; use real text for Persian or an edited slogan.
+			$helanak_text_tagline = 'fa' === helanak_current_lang() || "Life's Sweetest Beginning" !== $helanak_tagline;
+			$helanak_footer_logo = $helanak_text_tagline ? 'helanak-logo-no-tagline.svg' : 'helanak-logo-with-name-and-tagline.svg';
+			?>
+			<a class="helanak-footer-brand" href="<?php echo esc_url( add_query_arg( 'lang', helanak_current_lang(), home_url( '/' ) ) ); ?>" rel="home">
+				<img src="<?php echo esc_url( Helanak_Theme_Branding::asset( $helanak_footer_logo ) ); ?>" width="732" height="<?php echo $helanak_text_tagline ? '508' : '581'; ?>" alt="<?php echo esc_attr( get_bloginfo( 'name' ) ); ?>" loading="lazy" decoding="async">
+				<?php if ( $helanak_text_tagline ) : ?><span class="helanak-footer-brand__tagline"><?php echo esc_html( $helanak_tagline ); ?></span><?php endif; ?>
+			</a>
 			<a class="helanak-enamad" referrerpolicy="origin" target="_blank" rel="noopener" href="https://trustseal.enamad.ir/?id=8602542&amp;Code=mNl62jCD0nm6fYIIYBbwAaKYZnfclC6l">
 				<img referrerpolicy="origin" src="https://trustseal.enamad.ir/logo.aspx?id=8602542&amp;Code=mNl62jCD0nm6fYIIYBbwAaKYZnfclC6l" alt="<?php esc_attr_e( 'E-Namad electronic trust seal', 'wp-helanak-kids-theme' ); ?>" width="125" height="136" loading="lazy" decoding="async" code="mNl62jCD0nm6fYIIYBbwAaKYZnfclC6l">
 			</a>

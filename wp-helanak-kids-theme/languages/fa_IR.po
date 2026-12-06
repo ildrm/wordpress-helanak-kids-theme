@@ -10,7 +10,7 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Domain: wp-helanak-kids-theme\n"
 
-#: footer.php:16
+#: footer.php:15
 msgid "Footer"
 msgstr "پاورقی"
 
@@ -18,15 +18,15 @@ msgstr "پاورقی"
 msgid "All rights reserved."
 msgstr "تمامی حقوق محفوظ است."
 
-#: footer.php:27
+#: footer.php:32
 msgid "Open cart"
 msgstr "باز کردن سبد خرید"
 
-#: footer.php:34 inc/class-assets.php:130
+#: footer.php:39 inc/class-assets.php:130
 msgid "Close"
 msgstr "بستن"
 
-#: functions.php:104
+#: functions.php:107
 msgid "WP Helanak Kids Theme requires WooCommerce to be installed and active."
 msgstr "قالب «WP Helanak Kids» به نصب و فعال بودن ووکامرس نیاز دارد."
 
@@ -370,7 +370,7 @@ msgstr "محصول یافت نشد."
 msgid "View full details"
 msgstr "مشاهده‌ی جزئیات کامل"
 
-#: inc/class-single-product-hooks.php:48
+#: inc/class-single-product-hooks.php:95
 msgid "Safety & Age"
 msgstr "ایمنی و سن"
 
@@ -727,7 +727,7 @@ msgstr "محصولی یافت نشد"
 msgid "Recently viewed"
 msgstr "بازدیدهای اخیر"
 
-#: footer.php:38
+#: footer.php:43
 msgid "Your cart is napping — nothing in it yet."
 msgstr "سبد خرید شما خواب است — هنوز چیزی داخلش نیست."
 
@@ -735,11 +735,11 @@ msgstr "سبد خرید شما خواب است — هنوز چیزی داخلش 
 msgid "Clear filters"
 msgstr "پاک کردن فیلترها"
 
-#: footer.php:32
+#: footer.php:37
 msgid "Your cart"
 msgstr "سبد خرید شما"
 
-#: footer.php:39
+#: footer.php:44
 msgid "Start shopping"
 msgstr "شروع خرید"
 
@@ -988,7 +988,7 @@ msgstr "درباره محصول یا سفارش‌تان بپرسید"
 msgid "Your wishlist is waiting for a little inspiration."
 msgstr "فهرست علاقه‌مندی‌ها منتظر یک کشف دوست‌داشتنی است."
 
-#: functions.php:79
+#: functions.php:82
 msgid ""
 "Activate Helanak Core 0.3.0 or later for store forms, shipping progress, "
 "product safety, badges, and age filters. Storefront pages remain available "
@@ -1099,6 +1099,24 @@ msgstr "نماد اعتماد الکترونیکی"
 #, php-format
 msgid "Toggle submenu for %s"
 msgstr "باز و بسته کردن زیرمنوی %s"
+
+#: inc/content-copy.php:28
+msgid "Helanak | Baby & Kids Store"
+msgstr "هلانک | فروشگاه کودک و نوزاد"
+
+#: inc/content-copy.php:29
+msgid ""
+"Discover baby clothing, bedding, toys and everyday essentials at Helanak."
+msgstr ""
+"لباس نوزاد، رختخواب، اسباب‌بازی و ملزومات روزمرهٔ کودک را در هلانک ببینید."
+
+#: inc/content-copy.php:11
+msgid "Life's Sweetest Beginning..."
+msgstr "برای شروع قشنگ‌ترین قصه زندگی..."
+
+#: inc/content-copy.php:12
+msgid "Life's Sweetest Beginning"
+msgstr "برای شروع قشنگ‌ترین قصه زندگی"
 
 #~ msgid "Shop by world"
 #~ msgstr "خرید بر اساس دنیا"

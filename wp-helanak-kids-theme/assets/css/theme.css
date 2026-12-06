@@ -3128,6 +3128,16 @@ body .helanak-variation-dropdown .select2-results__option.select2-results__optio
 	flex: 0 0 82px;
 }
 
+@media (max-width: 420px) {
+	.woocommerce div.product .helanak-product-price-row > .price {
+		font-size: clamp(16px, 5.2vw, 22px);
+	}
+	.woocommerce div.product .helanak-product-price-row .woocommerce-Price-amount {
+		display: inline-block;
+		white-space: nowrap;
+	}
+}
+
 .woocommerce div.product p.price del {
 	color: var( --helanak-muted );
 	font-size: 17px;
@@ -3643,6 +3653,8 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px
 .helanak-logo__name { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .helanak-logo__mark { flex: 0 0 34px; }
 .helanak-logo .custom-logo { max-width: 180px; max-height: 48px; width: auto; height: auto; }
+.helanak-logo > a { min-height: 44px; }
+.helanak-logo__symbol { display: block; width: 50px; height: auto; flex: 0 0 50px; }
 .helanak-menu { display: flex; align-items: center; gap: 18px; list-style: none; margin: 0; padding: 0; flex-wrap: wrap; }
 .helanak-menu > li { position: relative; margin: 0; padding: 0; }
 .helanak-menu a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; color: var( --text-color ); }
@@ -3793,7 +3805,10 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px
 .helanak-site-footer p { color: var( --helanak-muted ); }
 .helanak-nav--footer { display: flex; justify-content: center; margin-bottom: 16px; }
 .helanak-nav--footer .helanak-menu { justify-content: center; }
-.helanak-footer-trust { display: flex; justify-content: center; margin-block: 24px; }
+.helanak-footer-identity { display: flex; align-items: center; justify-content: center; gap: 48px; flex-wrap: wrap; margin-block: 28px; }
+.helanak-footer-brand { display: block; width: 296px; max-width: 100%; padding: 8px; }
+.helanak-footer-brand img { display: block; width: 100%; height: auto; }
+.helanak-footer-brand__tagline { display: block; margin-block-start: 16px; color: #FF4E00; font-size: 16px; font-weight: 500; line-height: 1.8; text-align: center; text-wrap: balance; }
 .helanak-enamad { display: inline-flex; align-items: center; justify-content: center; inline-size: 160px; min-block-size: 162px; padding: 12px; border: 1px solid var( --border-color ); border-radius: 16px; background: var( --background-color ); }
 .helanak-enamad:focus-visible { outline: 2px solid var( --helanak-link ); outline-offset: 4px; }
 .helanak-enamad img { display: block; width: 125px; height: 136px; max-width: 100%; object-fit: contain; cursor: pointer; }
@@ -3826,6 +3841,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px
 	.helanak-logo { grid-area: brand; font-size: 1rem; }
 	.helanak-logo__mark { width: 32px; height: 32px; flex-basis: 32px; }
 	.helanak-logo .custom-logo { max-width: 165px; max-height: 44px; }
+	.helanak-logo__symbol { width: 44px; flex-basis: 44px; }
 	.helanak-header__icons { grid-area: actions; margin: 0; gap: 5px; }
 	.helanak-header__search { grid-area: search; display: flex; width: 100%; max-width: none; min-width: 0; }
 	.helanak-lang-switch { grid-area: language; justify-content: flex-end; }
@@ -3847,6 +3863,8 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px
 .helanak-nav-open .helanak-header { z-index: 60; }
 .helanak-nav-open .helanak-mini-cart-button, .helanak-nav-open .helanak-compare-pill { visibility: hidden; }
 @media ( max-width: 782px ) {
+	.helanak-footer-identity { gap: 24px; }
+	.helanak-footer-brand { width: 276px; }
 	.admin-bar .helanak-header { top: 46px; }
 	.helanak-container { padding-inline: 20px; }
 	.helanak-ticker { gap: 4px; padding-inline: 12px; font-size: 12px; }

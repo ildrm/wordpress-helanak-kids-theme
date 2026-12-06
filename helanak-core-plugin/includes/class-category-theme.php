@@ -39,7 +39,7 @@ class Helanak_Core_Category_Theme {
 		$image_url   = $image_id ? wp_get_attachment_image_url( $image_id, 'large' ) : '';
 
 		$label_en = $label_en ?: $term->name;
-		$label_fa = $label_fa ?: $label_en;
+		$label_fa = $label_fa ?: $term->name;
 
 		return array(
 			'label_en'    => $label_en,

@@ -1,6 +1,8 @@
 """Merge extracted source catalogs, preserve translations, and compile Persian MO files."""
 
+import ast
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -43,8 +45,17 @@ def main():
     catalogs = []
     missing = []
     for source, target in pairs:
+        template = polib.pofile(str(root / source))
+        if source.startswith('wp-helanak-kids-theme/'):
+            registry = (root / 'wp-helanak-kids-theme/inc/content-copy.php').read_text(encoding='utf-8')
+            # Registry defaults deliberately remain English until the requested locale is known.
+            for match in re.finditer(r'''=>\s*('(?:\\.|[^'\\])*'|"(?:\\.|[^"\\])*")''', registry):
+                message = ast.literal_eval(match[1])
+                if message and not template.find(message):
+                    template.append(polib.POEntry(msgid=message, occurrences=[('inc/content-copy.php', str(registry[:match.start()].count('\n') + 1))]))
+            template.save(str(root / source))
         po = polib.pofile(str(root / target))
-        po.merge(polib.pofile(str(root / source)))
+        po.merge(template)
         for entry in po:
             if entry.obsolete:
                 continue

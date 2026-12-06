@@ -37,6 +37,7 @@ class Helanak_Core_Language_Switcher {
 			return $items;
 		}
 		foreach ( $items as $item ) {
+			if ( 'en' === self::current_lang() ) { $item->url = add_query_arg( 'lang', 'en', $item->url ); }
 			$label = get_post_meta( $item->ID, 'helanak_menu_label_' . self::current_lang(), true );
 			if ( is_string( $label ) && '' !== $label ) {
 				$item->title = $label;

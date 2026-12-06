@@ -148,7 +148,7 @@ class Helanak_Core_Age_Taxonomy {
 		$color_end   = sanitize_hex_color( get_term_meta( $term->term_id, self::META_COLOR_END, true ) );
 
 		$label_en = $label_en ?: $term->name;
-		$label_fa = $label_fa ?: ( (string) get_term_meta( $term->term_id, 'name_fa', true ) ?: $label_en );
+		$label_fa = $label_fa ?: ( (string) get_term_meta( $term->term_id, 'name_fa', true ) ?: $term->name );
 
 		return array(
 			'label'         => 'fa' === $lang ? $label_fa : $label_en,

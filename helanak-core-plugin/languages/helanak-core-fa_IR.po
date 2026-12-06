@@ -114,6 +114,7 @@ msgid "Display order"
 msgstr "ترتیب نمایش"
 
 #: includes/class-category-theme.php:116
+#: includes/class-translation-admin.php:90
 msgid "English display title"
 msgstr "عنوان نمایشی انگلیسی"
 
@@ -179,6 +180,7 @@ msgid "Background"
 msgstr "پس‌زمینه"
 
 #: includes/class-badge-engine.php:234
+#: includes/class-translation-admin.php:170
 msgid "Text"
 msgstr "متن"
 
@@ -246,11 +248,11 @@ msgstr ""
 msgid "Helanak"
 msgstr "هلانک"
 
-#: includes/class-language-switcher.php:54
+#: includes/class-language-switcher.php:55
 msgid "English navigation label"
 msgstr "عنوان منو به انگلیسی"
 
-#: includes/class-language-switcher.php:54
+#: includes/class-language-switcher.php:55
 msgid "Persian navigation label"
 msgstr "عنوان منو به فارسی"
 
@@ -369,6 +371,177 @@ msgstr "سن"
 #: includes/class-catalog-filters.php:28
 msgid "Product highlights"
 msgstr "نشان محصول"
+
+#: includes/class-translation-admin.php:33
+#: includes/class-translation-admin.php:195
+msgid "English title"
+msgstr "عنوان انگلیسی"
+
+#: includes/class-translation-admin.php:33
+#: includes/class-translation-admin.php:90
+msgid "English description / content"
+msgstr "توضیحات / محتوای انگلیسی"
+
+#: includes/class-translation-admin.php:34
+msgid "English short description / excerpt"
+msgstr "توضیح کوتاه / چکیدهٔ انگلیسی"
+
+#: includes/class-translation-admin.php:34
+msgid "English SEO title"
+msgstr "عنوان سئوی انگلیسی"
+
+#: includes/class-translation-admin.php:35
+msgid "English SEO description"
+msgstr "توضیح سئوی انگلیسی"
+
+#: includes/class-translation-admin.php:35
+msgid "English age suitability note"
+msgstr "توضیح ردهٔ سنی به انگلیسی"
+
+#: includes/class-translation-admin.php:36
+msgid "English choking hazard text"
+msgstr "هشدار خفگی به انگلیسی"
+
+#: includes/class-translation-admin.php:36
+msgid "English material / certification"
+msgstr "جنس / گواهی محصول به انگلیسی"
+
+#: includes/class-translation-admin.php:41
+msgid "English content — Helanak"
+msgstr "محتوای انگلیسی — هلانک"
+
+#: includes/class-translation-admin.php:47
+msgid ""
+"Edit Persian content in the standard fields above. Edit its English version "
+"here. Product IDs, prices, stock and attribute values are shared between "
+"languages."
+msgstr ""
+"محتوای فارسی را در فیلدهای اصلی بالا و نسخهٔ انگلیسی را در این بخش ویرایش "
+"کنید. شناسه، قیمت، موجودی و مقادیر ویژگی‌های محصول در هر دو زبان مشترک "
+"هستند."
+
+#: includes/class-translation-admin.php:137
+#: includes/class-translation-admin.php:163
+msgid "Bilingual content"
+msgstr "محتوای دوزبانه"
+
+#: includes/class-translation-admin.php:163
+msgid ""
+"Persian uses the standard WordPress fields. Open a product, page, post or "
+"taxonomy term to edit its English content. Attribute identifiers and "
+"variation values stay unchanged."
+msgstr ""
+"متن فارسی در فیلدهای اصلی وردپرس قرار دارد. برای ویرایش متن انگلیسی، محصول، "
+"برگه، نوشته یا مورد دسته‌بندی را باز کنید. شناسهٔ ویژگی‌ها و مقادیر متغیرها "
+"در هر دو زبان مشترک هستند."
+
+#: includes/class-translation-admin.php:165
+msgid "Content translation status"
+msgstr "وضعیت ترجمهٔ محتوا"
+
+#: includes/class-translation-admin.php:170
+msgid "Storefront text in both languages"
+msgstr "متن‌های فروشگاه در هر دو زبان"
+
+#: includes/class-translation-admin.php:170
+msgid "Persian"
+msgstr "فارسی"
+
+#: includes/class-translation-admin.php:172
+msgid "Contact address"
+msgstr "نشانی تماس"
+
+#: includes/class-translation-admin.php:172
+msgid "Support hours"
+msgstr "ساعت پاسخ‌گویی"
+
+#: includes/class-translation-admin.php:182
+msgid "English attribute labels and custom options"
+msgstr "عنوان انگلیسی ویژگی‌ها و گزینه‌های سفارشی"
+
+#: includes/class-translation-admin.php:185
+msgid "Attribute label"
+msgstr "عنوان ویژگی"
+
+#: includes/class-translation-admin.php:194
+msgid "English alternative text"
+msgstr "متن جایگزین انگلیسی"
+
+#: includes/class-translation-admin.php:196
+msgid "English caption"
+msgstr "توضیح تصویر به انگلیسی"
+
+#: includes/class-translation-admin.php:206
+msgid "English variation description"
+msgstr "توضیح انگلیسی متغیر"
+
+#: includes/class-translation-rest.php:68
+msgid "Translation inventory could not be read."
+msgstr "فهرست محتوای قابل ترجمه خوانده نشد."
+
+#: includes/class-translation-rest.php:84
+msgid "Unsupported or duplicate translation field."
+msgstr "فیلد ترجمه پشتیبانی نمی‌شود یا تکراری است."
+
+#: includes/class-translation-rest.php:87
+msgid "Content changed after export. Refresh before updating translations."
+msgstr ""
+"محتوا پس از دریافت فهرست تغییر کرده است. پیش از به‌روزرسانی ترجمه، اطلاعات "
+"را دوباره دریافت کنید."
+
+#: includes/class-commerce-translations.php:27
+msgid "English registration privacy text"
+msgstr "متن حریم خصوصی ثبت‌نام به انگلیسی"
+
+#: includes/class-commerce-translations.php:27
+msgid "English checkout privacy text"
+msgstr "متن حریم خصوصی پرداخت به انگلیسی"
+
+#: includes/class-commerce-translations.php:29
+msgid ""
+"Shown in English. Keep the [privacy_policy] placeholder for the policy link."
+" Edit Persian in the standard field above."
+msgstr ""
+"در نسخهٔ انگلیسی نمایش داده می‌شود. برای پیوند حریم خصوصی، عبارت "
+"[privacy_policy] را نگه دارید. متن فارسی را در فیلد اصلی بالا ویرایش کنید."
+
+#: includes/class-commerce-translations.php:37
+msgid "English payment method title"
+msgstr "عنوان انگلیسی روش پرداخت"
+
+#: includes/class-commerce-translations.php:38
+msgid "English payment method description"
+msgstr "توضیح انگلیسی روش پرداخت"
+
+#: includes/class-content-translations.php:203
+msgid "Helanak | Baby & Kids Store"
+msgstr "هلانک | فروشگاه کودک و نوزاد"
+
+#: includes/class-content-translations.php:207
+msgid "Search results for “%s”"
+msgstr "نتایج جست‌وجو برای «%s»"
+
+#: includes/class-content-translations.php:219
+msgid "Page %d"
+msgstr "صفحهٔ %d"
+
+#: includes/class-content-translations.php:224
+msgid ""
+"Discover baby clothing, bedding, toys and everyday essentials at Helanak."
+msgstr ""
+"لباس نوزاد، رختخواب، اسباب‌بازی و ملزومات روزمرهٔ کودک را در هلانک ببینید."
+
+#: includes/class-content-translations.php:227
+msgid ""
+"Browse baby clothing, bedding, toys and everyday essentials at Helanak. Find"
+" products by category, age and the details that matter to your family."
+msgstr ""
+"خرید لباس نوزاد، رختخواب، اسباب‌بازی و ملزومات کودک در هلانک؛ محصولات را بر "
+"اساس دسته، سن و ویژگی‌های موردنیاز خانواده پیدا کنید."
+
+#: includes/class-content-translations.php:234
+msgid "Explore %s at Helanak."
+msgstr "محصولات %s را در هلانک ببینید."
 
 #~ msgid "Limited"
 #~ msgstr "محدود"

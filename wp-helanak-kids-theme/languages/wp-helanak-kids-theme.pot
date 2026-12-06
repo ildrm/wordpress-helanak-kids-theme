@@ -2,17 +2,17 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: WP Helanak Kids Theme 0.7.9\n"
+"Project-Id-Version: WP Helanak Kids Theme 0.7.15\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/wp-helanak-kids-theme\n"
+"POT-Creation-Date: 2026-12-05T22:57:53+01:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-23T05:17:18+01:00\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: wp-helanak-kids-theme\n"
+"X-Generator: WP-CLI 2.12.0\n"
 
 #. Theme Name of the theme
 #: style.css
@@ -27,7 +27,10 @@ msgstr ""
 
 #. Description of the theme
 #: style.css
-msgid "Classic WooCommerce theme for Helanak Kids with Persian/English layouts, seasonal colors, accessible shopping interactions, and animated animal companions. Store data and rules are provided by the Helanak Core plugin."
+msgid ""
+"Classic WooCommerce theme for Helanak Kids with Persian/English layouts, "
+"seasonal colors, accessible shopping interactions, and animated animal "
+"companions. Store data and rules are provided by the Helanak Core plugin."
 msgstr ""
 
 #. Author of the theme
@@ -51,18 +54,15 @@ msgstr ""
 msgid "Browse the shop"
 msgstr ""
 
-#: 404.php:35
-#: 404.php:38
-#: woocommerce/archive-product.php:106
+#: 404.php:35 404.php:38 woocommerce/archive-product.php:106
 msgid "Search"
 msgstr ""
 
-#: 404.php:36
-#: header.php:35
+#: 404.php:36 header.php:35
 msgid "Search for toys, clothes…"
 msgstr ""
 
-#: footer.php:16
+#: footer.php:15
 msgid "Footer"
 msgstr ""
 
@@ -70,9 +70,7 @@ msgstr ""
 msgid "E-Namad electronic trust seal"
 msgstr ""
 
-#: footer.php:22
-#: header.php:20
-#: inc/class-assets.php:124
+#: footer.php:22 header.php:20 inc/class-assets.php:124
 msgid "Pause animations"
 msgstr ""
 
@@ -80,32 +78,34 @@ msgstr ""
 msgid "All rights reserved."
 msgstr ""
 
-#: footer.php:27
+#: footer.php:32
 msgid "Open cart"
 msgstr ""
 
-#: footer.php:32
+#: footer.php:37
 msgid "Your cart"
 msgstr ""
 
-#: footer.php:34
-#: inc/class-assets.php:130
+#: footer.php:39 inc/class-assets.php:130
 msgid "Close"
 msgstr ""
 
-#: footer.php:38
+#: footer.php:43
 msgid "Your cart is napping — nothing in it yet."
 msgstr ""
 
-#: footer.php:39
+#: footer.php:44
 msgid "Start shopping"
 msgstr ""
 
-#: functions.php:79
-msgid "Activate Helanak Core 0.3.0 or later for store forms, shipping progress, product safety, badges, and age filters. Storefront pages remain available when the companion plugin is missing."
+#: functions.php:82
+msgid ""
+"Activate Helanak Core 0.3.0 or later for store forms, shipping progress, "
+"product safety, badges, and age filters. Storefront pages remain available "
+"when the companion plugin is missing."
 msgstr ""
 
-#: functions.php:104
+#: functions.php:107
 msgid "WP Helanak Kids Theme requires WooCommerce to be installed and active."
 msgstr ""
 
@@ -117,15 +117,11 @@ msgstr ""
 msgid "Skip to content"
 msgstr ""
 
-#: header.php:31
-#: header.php:50
-#: header.php:51
-#: inc/class-customizer.php:237
+#: header.php:31 header.php:50 header.php:51 inc/class-customizer.php:237
 msgid "Primary"
 msgstr ""
 
-#: header.php:34
-#: header.php:36
+#: header.php:34 header.php:36
 msgid "Search products"
 msgstr ""
 
@@ -133,9 +129,7 @@ msgstr ""
 msgid "Language"
 msgstr ""
 
-#: header.php:45
-#: inc/class-assets.php:129
-#: woocommerce/archive-product.php:97
+#: header.php:45 inc/class-assets.php:129 woocommerce/archive-product.php:97
 msgid "Wishlist"
 msgstr ""
 
@@ -152,7 +146,8 @@ msgid "Stories, tips & new arrivals"
 msgstr ""
 
 #: home.php:28
-msgid "Sizing guides, seasonal picks, and a peek behind the scenes at Helanak Kids."
+msgid ""
+"Sizing guides, seasonal picks, and a peek behind the scenes at Helanak Kids."
 msgstr ""
 
 #: home.php:48
@@ -160,9 +155,7 @@ msgid "★ Featured"
 msgstr ""
 
 #. translators: 1: post date, 2: estimated reading time
-#: home.php:59
-#: home.php:91
-#: single.php:27
+#: home.php:59 home.php:91 single.php:27
 #, php-format
 msgid "%1$s · %2$s"
 msgstr ""
@@ -185,13 +178,11 @@ msgstr ""
 msgid "Compare (%d products)"
 msgstr ""
 
-#: inc/class-assets.php:114
-#: woocommerce/content-product.php:120
+#: inc/class-assets.php:114 woocommerce/content-product.php:120
 msgid "Add to compare"
 msgstr ""
 
-#: inc/class-assets.php:115
-#: inc/class-compare.php:80
+#: inc/class-assets.php:115 inc/class-compare.php:80
 msgid "Remove from comparison"
 msgstr ""
 
@@ -211,8 +202,7 @@ msgstr ""
 msgid "Hover to zoom · Click to enlarge"
 msgstr ""
 
-#: inc/class-assets.php:120
-#: woocommerce/content-product.php:108
+#: inc/class-assets.php:120 woocommerce/content-product.php:108
 msgid "Quick view"
 msgstr ""
 
@@ -255,14 +245,12 @@ msgstr ""
 msgid "Reduced motion is respected automatically via prefers-reduced-motion."
 msgstr ""
 
-#: inc/class-compare.php:31
-#: inc/class-quick-view.php:28
+#: inc/class-compare.php:31 inc/class-quick-view.php:28
 #: inc/class-quick-view.php:33
 msgid "Product not found."
 msgstr ""
 
-#: inc/class-compare.php:52
-#: woocommerce/archive-product.php:137
+#: inc/class-compare.php:52 woocommerce/archive-product.php:137
 #: woocommerce/archive-product.php:139
 msgid "Price"
 msgstr ""
@@ -316,18 +304,15 @@ msgstr ""
 msgid "Choking hazard"
 msgstr ""
 
-#: inc/class-compare.php:145
-#: woocommerce/content-product.php:150
+#: inc/class-compare.php:145 woocommerce/content-product.php:150
 msgid "In stock"
 msgstr ""
 
-#: inc/class-compare.php:147
-#: woocommerce/content-product.php:152
+#: inc/class-compare.php:147 woocommerce/content-product.php:152
 msgid "Available on backorder"
 msgstr ""
 
-#: inc/class-compare.php:149
-#: woocommerce/content-product.php:154
+#: inc/class-compare.php:149 woocommerce/content-product.php:154
 msgid "Out of stock"
 msgstr ""
 
@@ -336,7 +321,9 @@ msgid "Please wait a few minutes before sending another message."
 msgstr ""
 
 #: inc/class-contact-form.php:68
-msgid "Your message could not be sent. Your details are saved below; please try again later."
+msgid ""
+"Your message could not be sent. Your details are saved below; please try "
+"again later."
 msgstr ""
 
 #: inc/class-customizer.php:35
@@ -472,7 +459,9 @@ msgid "Helanak Kids Settings"
 msgstr ""
 
 #: inc/class-customizer.php:140
-msgid "Season colors, character visibility, and per-feature/detail toggles for the Helanak Kids storefront."
+msgid ""
+"Season colors, character visibility, and per-feature/detail toggles for the "
+"Helanak Kids storefront."
 msgstr ""
 
 #: inc/class-customizer.php:150
@@ -496,27 +485,24 @@ msgid "Public contact details"
 msgstr ""
 
 #: inc/class-customizer.php:168
-msgid "Only details entered here are shown publicly. The site administrator email stays private."
+msgid ""
+"Only details entered here are shown publicly. The site administrator email "
+"stays private."
 msgstr ""
 
-#: inc/class-customizer.php:170
-#: page-contact.php:34
-#: page-contact.php:41
+#: inc/class-customizer.php:170 page-contact.php:34 page-contact.php:41
 msgid "Email"
 msgstr ""
 
-#: inc/class-customizer.php:171
-#: page-contact.php:42
+#: inc/class-customizer.php:171 page-contact.php:42
 msgid "Phone"
 msgstr ""
 
-#: inc/class-customizer.php:172
-#: page-contact.php:43
+#: inc/class-customizer.php:172 page-contact.php:43
 msgid "Address"
 msgstr ""
 
-#: inc/class-customizer.php:173
-#: page-contact.php:44
+#: inc/class-customizer.php:173 page-contact.php:44
 msgid "Support hours"
 msgstr ""
 
@@ -529,7 +515,9 @@ msgid "Mode"
 msgstr ""
 
 #: inc/class-customizer.php:197
-msgid "Automatic derives the season from today's date at the site timezone. Manual lets you pin one season year-round."
+msgid ""
+"Automatic derives the season from today's date at the site timezone. Manual "
+"lets you pin one season year-round."
 msgstr ""
 
 #: inc/class-customizer.php:199
@@ -553,7 +541,10 @@ msgid "Campaign name"
 msgstr ""
 
 #: inc/class-customizer.php:226
-msgid "e.g. \"Back to School\", \"Eid\", \"Black Friday\". Layers on top of the base season as a data-campaign attribute for campaign-specific CSS/banners; it does not replace the season palette."
+msgid ""
+"e.g. \"Back to School\", \"Eid\", \"Black Friday\". Layers on top of the "
+"base season as a data-campaign attribute for campaign-specific CSS/banners; "
+"it does not replace the season palette."
 msgstr ""
 
 #: inc/class-customizer.php:232
@@ -589,7 +580,9 @@ msgid "Show mascot characters at all"
 msgstr ""
 
 #: inc/class-customizer.php:303
-msgid "Master switch. Turning this off hides every character regardless of the per-character toggles below."
+msgid ""
+"Master switch. Turning this off hides every character regardless of the per-"
+"character toggles below."
 msgstr ""
 
 #: inc/class-customizer.php:314
@@ -597,7 +590,9 @@ msgid "Ambient seasonal particles"
 msgstr ""
 
 #: inc/class-customizer.php:315
-msgid "Falling petals/leaves/snow etc. Always off when the visitor has prefers-reduced-motion enabled, regardless of this setting."
+msgid ""
+"Falling petals/leaves/snow etc. Always off when the visitor has prefers-"
+"reduced-motion enabled, regardless of this setting."
 msgstr ""
 
 #: inc/class-customizer.php:326
@@ -605,7 +600,9 @@ msgid "Context-aware idle behaviors"
 msgstr ""
 
 #: inc/class-customizer.php:327
-msgid "Dog hops on add-to-cart, cat sleeps when idle, a bird flies past on scroll, etc. (spec section 8.4)."
+msgid ""
+"Dog hops on add-to-cart, cat sleeps when idle, a bird flies past on scroll, "
+"etc. (spec section 8.4)."
 msgstr ""
 
 #: inc/class-customizer.php:331
@@ -613,7 +610,9 @@ msgid "Surprise animal visitors"
 msgstr ""
 
 #: inc/class-customizer.php:331
-msgid "A matching animal friend joins the seasonal hero. It never covers shopping controls."
+msgid ""
+"A matching animal friend joins the seasonal hero. It never covers shopping "
+"controls."
 msgstr ""
 
 #: inc/class-customizer.php:372
@@ -656,7 +655,7 @@ msgstr ""
 msgid "Free shipping progress"
 msgstr ""
 
-#: inc/class-single-product-hooks.php:48
+#: inc/class-single-product-hooks.php:95
 msgid "Safety & Age"
 msgstr ""
 
@@ -668,8 +667,7 @@ msgstr ""
 msgid "Footer Menu"
 msgstr ""
 
-#: inc/class-theme-setup.php:64
-#: sidebar-shop.php:10
+#: inc/class-theme-setup.php:64 sidebar-shop.php:10
 msgid "Shop Sidebar"
 msgstr ""
 
@@ -719,8 +717,7 @@ msgstr ""
 msgid "Explore clothes, toys, and everyday finds for little ones."
 msgstr ""
 
-#: page-about.php:15
-#: woocommerce/archive-product.php:184
+#: page-about.php:15 woocommerce/archive-product.php:184
 msgid "Explore the shop"
 msgstr ""
 
@@ -733,7 +730,8 @@ msgid "We'd love to hear from you"
 msgstr ""
 
 #: page-contact.php:17
-msgid "Questions about an order, sizing, or just want to say hi? Send us a message."
+msgid ""
+"Questions about an order, sizing, or just want to say hi? Send us a message."
 msgstr ""
 
 #: page-contact.php:25
@@ -769,15 +767,16 @@ msgid "A little help, when you need it"
 msgstr ""
 
 #: page-contact.php:40
-msgid "Include your order number if you are asking about an order. Please keep payment details out of your message."
+msgid ""
+"Include your order number if you are asking about an order. Please keep "
+"payment details out of your message."
 msgstr ""
 
 #. Template Name of the theme
 msgid "Sale / Campaign"
 msgstr ""
 
-#: page-sale.php:68
-#: template-parts/section-flash-sale.php:38
+#: page-sale.php:68 template-parts/section-flash-sale.php:38
 msgid "Flash sale"
 msgstr ""
 
@@ -789,18 +788,15 @@ msgstr ""
 msgid "Limited-time prices on favorites across the shop — while stock lasts."
 msgstr ""
 
-#: page-sale.php:75
-#: template-parts/section-flash-sale.php:43
+#: page-sale.php:75 template-parts/section-flash-sale.php:43
 msgid "hrs"
 msgstr ""
 
-#: page-sale.php:76
-#: template-parts/section-flash-sale.php:44
+#: page-sale.php:76 template-parts/section-flash-sale.php:44
 msgid "min"
 msgstr ""
 
-#: page-sale.php:77
-#: template-parts/section-flash-sale.php:45
+#: page-sale.php:77 template-parts/section-flash-sale.php:45
 msgid "sec"
 msgstr ""
 
@@ -809,8 +805,7 @@ msgid "Deal of the day"
 msgstr ""
 
 #. translators: 1: units sold, 2: total units.
-#: page-sale.php:123
-#: template-parts/section-flash-sale.php:78
+#: page-sale.php:123 template-parts/section-flash-sale.php:78
 #, php-format
 msgid "Sold %1$s of %2$s"
 msgstr ""
@@ -823,8 +818,7 @@ msgstr ""
 msgid "More on sale"
 msgstr ""
 
-#: page-sale.php:160
-#: template-parts/section-flash-sale.php:89
+#: page-sale.php:160 template-parts/section-flash-sale.php:89
 msgid "No active sales right now — check back soon!"
 msgstr ""
 
@@ -914,7 +908,9 @@ msgid "Clothes and toys your kids will actually love"
 msgstr ""
 
 #: template-parts/section-hero.php:88
-msgid "Explore clothes and toys by age, category, and the details that matter to your family."
+msgid ""
+"Explore clothes and toys by age, category, and the details that matter to "
+"your family."
 msgstr ""
 
 #: template-parts/section-hero.php:91
@@ -1017,13 +1013,11 @@ msgstr ""
 msgid "Enter a product name"
 msgstr ""
 
-#: woocommerce/archive-product.php:110
-#: woocommerce/archive-product.php:119
+#: woocommerce/archive-product.php:110 woocommerce/archive-product.php:119
 msgid "Product filters"
 msgstr ""
 
-#: woocommerce/archive-product.php:111
-#: woocommerce/archive-product.php:116
+#: woocommerce/archive-product.php:111 woocommerce/archive-product.php:116
 msgid "Filters"
 msgstr ""
 
@@ -1039,8 +1033,7 @@ msgstr ""
 msgid "Max"
 msgstr ""
 
-#: woocommerce/archive-product.php:148
-#: woocommerce/archive-product.php:150
+#: woocommerce/archive-product.php:148 woocommerce/archive-product.php:150
 msgid "Availability and offers"
 msgstr ""
 
@@ -1070,4 +1063,21 @@ msgstr ""
 
 #: woocommerce/content-product.php:95
 msgid "Add to wishlist"
+msgstr ""
+
+#: inc/content-copy.php:28
+msgid "Helanak | Baby & Kids Store"
+msgstr ""
+
+#: inc/content-copy.php:29
+msgid ""
+"Discover baby clothing, bedding, toys and everyday essentials at Helanak."
+msgstr ""
+
+#: inc/content-copy.php:11
+msgid "Life's Sweetest Beginning..."
+msgstr ""
+
+#: inc/content-copy.php:12
+msgid "Life's Sweetest Beginning"
 msgstr ""

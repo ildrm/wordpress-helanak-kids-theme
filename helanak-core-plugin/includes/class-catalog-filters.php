@@ -32,7 +32,7 @@ class Helanak_Core_Catalog_Filters {
 			$definitions[] = array(
 				'key'        => 'helanak_attr_' . $name,
 				'taxonomy'   => wc_attribute_taxonomy_name( $name ),
-				'label'      => $attribute->attribute_label ?: $name,
+				'label'      => wc_attribute_label( wc_attribute_taxonomy_name( $name ) ),
 				'attribute'  => true,
 				'native_key' => 'filter_' . $name,
 				'query_key'  => 'query_type_' . $name,

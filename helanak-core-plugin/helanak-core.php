@@ -3,7 +3,7 @@
  * Plugin Name: Helanak Core
  * Plugin URI: https://helanak.com
  * Description: Store data and rules for Helanak Kids: age ranges, product safety, badges, languages, shipping eligibility, store forms, image optimization, and WooCommerce HPOS compatibility. Storefront presentation belongs to the Helanak theme.
- * Version: 0.3.5
+ * Version: 0.4.6
  * Requires at least: 6.5
  * Requires PHP: 8.1
  * Author: Helanak
@@ -18,12 +18,17 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'HELANAK_CORE_VERSION', '0.3.5' );
+define( 'HELANAK_CORE_VERSION', '0.4.6' );
 define( 'HELANAK_CORE_DIR', plugin_dir_path( __FILE__ ) );
 define( 'HELANAK_CORE_URL', plugin_dir_url( __FILE__ ) );
 define( 'HELANAK_CORE_FILE', __FILE__ );
 
 require_once HELANAK_CORE_DIR . 'includes/class-language-switcher.php';
+require_once HELANAK_CORE_DIR . 'includes/class-content-translations.php';
+require_once HELANAK_CORE_DIR . 'includes/class-translation-admin.php';
+require_once HELANAK_CORE_DIR . 'includes/class-translation-rest.php';
+require_once HELANAK_CORE_DIR . 'includes/class-commerce-translations.php';
+require_once HELANAK_CORE_DIR . 'includes/class-seo.php';
 require_once HELANAK_CORE_DIR . 'includes/class-hpos-compat.php';
 require_once HELANAK_CORE_DIR . 'includes/class-woocommerce-notice.php';
 require_once HELANAK_CORE_DIR . 'includes/class-age-taxonomy.php';
@@ -43,6 +48,9 @@ require_once HELANAK_CORE_DIR . 'includes/class-catalog-filters.php';
  */
 function helanak_core_init(): void {
 	load_plugin_textdomain( 'helanak-core', false, dirname( plugin_basename( HELANAK_CORE_FILE ) ) . '/languages' );
+	Helanak_Core_Content_Translations::init();
+	Helanak_Core_Commerce_Translations::init();
+	Helanak_Core_SEO::init();
 	Helanak_Core_Store_Forms::init();
 	Helanak_Core_Media::init();
 

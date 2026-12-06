@@ -30,8 +30,8 @@ if ( class_exists( 'Helanak_Core_Age_Taxonomy' ) ) {
 <section class="helanak-section" data-helanak-section="age_selector"<?php helanak_section_hidden_attr( 'age_selector' ); ?>>
 	<div class="helanak-container">
 		<div class="helanak-section__head">
-			<h2><?php esc_html_e( 'Shop by age', 'wp-helanak-kids-theme' ); ?></h2>
-			<span class="helanak-section__sub"><?php esc_html_e( 'Sizes that grow with them', 'wp-helanak-kids-theme' ); ?></span>
+			<h2><?php echo esc_html( helanak_content_text( 'copy_a6323ba095', __( 'Shop by age', 'wp-helanak-kids-theme' ) ) ); ?></h2>
+			<span class="helanak-section__sub"><?php echo esc_html( helanak_content_text( 'copy_f48a7d069c', __( 'Sizes that grow with them', 'wp-helanak-kids-theme' ) ) ); ?></span>
 		</div>
 		<?php if ( $helanak_ages ) : ?>
 			<div class="helanak-ages">

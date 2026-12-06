@@ -6,7 +6,7 @@ $helanak_parade_scale = array( 'rabbit' => .46, 'dog' => .56, 'cat' => .6, 'monk
 ?>
 <section class="helanak-section" data-helanak-section="friends_parade"<?php helanak_section_hidden_attr( 'friends_parade' ); ?>>
 	<div class="helanak-container"><div class="helanak-friends-card">
-		<h2><?php esc_html_e( 'Meet our friends', 'wp-helanak-kids-theme' ); ?></h2><p class="helanak-friends-card__sub"><?php esc_html_e( 'The little companions who play along while you shop', 'wp-helanak-kids-theme' ); ?></p>
+		<h2><?php echo esc_html( helanak_content_text( 'copy_6ae5d0fbdf', __( 'Meet our friends', 'wp-helanak-kids-theme' ) ) ); ?></h2><p class="helanak-friends-card__sub"><?php echo esc_html( helanak_content_text( 'copy_a264ec9bb0', __( 'The little companions who play along while you shop', 'wp-helanak-kids-theme' ) ) ); ?></p>
 		<div class="helanak-parade" dir="ltr">
 			<?php foreach ( Helanak_Theme_Customizer::character_labels() as $helanak_key => $helanak_label ) : ?><?php if ( Helanak_Character_Engine::is_enabled( $helanak_key ) ) : ?>
 				<button type="button" class="helanak-parade__item" data-helanak-greet data-friend-name="<?php echo esc_attr( $helanak_label ); ?>" aria-label="<?php echo esc_attr( sprintf( __( 'Say hello to %s', 'wp-helanak-kids-theme' ), $helanak_label ) ); ?>">

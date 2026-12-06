@@ -9,6 +9,7 @@ import base64
 import datetime
 import getpass
 import hashlib
+import http.client
 import io
 import json
 import re
@@ -65,12 +66,18 @@ class DirectAdmin:
         if content_type:
             headers["Content-Type"] = content_type
         request = urllib.request.Request("https://di101.limoodns.com:2222/" + endpoint, data=body, headers=headers, method=method)
-        try:
-            with self.opener.open(request, timeout=90) as response:
-                data = response.read()
-                status = response.status
-        except urllib.error.HTTPError as error:
-            raise RuntimeError(f"Hosting API {method} {endpoint.split('?')[0]} returned HTTP {error.code}.") from None
+        for attempt in range(2):
+            try:
+                with self.opener.open(request, timeout=20 if endpoint.startswith('api/filemanager/download-archive?') else 90) as response:
+                    data = response.read()
+                    status = response.status
+                break
+            except urllib.error.HTTPError as error:
+                raise RuntimeError(f"Hosting API {method} {endpoint.split('?')[0]} returned HTTP {error.code}.") from None
+            except (OSError, http.client.IncompleteRead):
+                # Retry interrupted read-only downloads once; never replay a mutation.
+                if method != 'GET' or attempt:
+                    raise
         if status not in (200, 201, 204):
             raise RuntimeError("Unexpected hosting API status: " + str(status))
         return data
@@ -298,6 +305,9 @@ def deploy(*, client, state):
             for item in listing["files"]:
                 if item["symlink"] or item["unixMode"] & 0o022:
                     raise RuntimeError("Unsafe staged symlink or writable permissions: " + component + "/" + item["name"])
+        # Check for source changes while the storefront is still available.
+        if archive_files(data=client.archive(record["target"]), component=component) != record["previous_files"]:
+            raise RuntimeError("Production component changed after its backup: " + component)
     maintenance = f"<?php /* {state['release']} */ $upgrading = {int(time.time())}; ?>\n".encode()
     state["maintenance_sha256"] = digest(maintenance)
     client.upload(directory=DOCUMENT_ROOT, name=".maintenance", data=maintenance)
@@ -307,9 +317,6 @@ def deploy(*, client, state):
     save(state)
     try:
         for component, record in state["components"].items():
-            # A fresh comparison prevents replacing code changed after staging.
-            if archive_files(data=client.archive(record["target"]), component=component) != record["previous_files"]:
-                raise RuntimeError("Production component changed after its backup: " + component)
             client.move(source=record["target"], destination=state["remote_directory"] + "/previous/" + component)
             state["moved_previous"].append(component)
             save(state)

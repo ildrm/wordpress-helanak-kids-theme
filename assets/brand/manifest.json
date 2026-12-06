@@ -1,0 +1,67 @@
+{
+  "originals_sha256": {
+    "helanak-symbol.svg": "805b27867c0d68426c49b7c0947c3b93dbc99e9d4c75c7f197f96ffb9d125afa",
+    "helanak-symbol.png": "89acf25759675236ae73a02d2049dbd54efc56bcc71bac104263203dc5d6ee26",
+    "helanak-logo-no-tagline.svg": "1d15658d42901f3be7a3516ed670e3efe787369e018bfafbc593b76c397788d6",
+    "helanak-logo-no-tagline.png": "2186b855a7b14a83b89bb69b7549f62dd2621df9e0287f0ee1b314798a0667a0",
+    "helanak-logo-with-name-and-tagline.svg": "871131e7c7bf2b246ae18ff441ec2da6adfe84d936029ebb023bc9bb6dda8ead",
+    "helanak-logo-with-name-and-tagline.png": "3b418311716984e20c0f7649d31445e537793962aa3c4bc1a99d80595aa68040"
+  },
+  "exports": [
+    {
+      "file": "helanak-icon-16.png",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "file": "helanak-icon-32.png",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "file": "helanak-icon-48.png",
+      "width": 48,
+      "height": 48
+    },
+    {
+      "file": "helanak-icon-180.png",
+      "width": 180,
+      "height": 180
+    },
+    {
+      "file": "helanak-icon-192.png",
+      "width": 192,
+      "height": 192
+    },
+    {
+      "file": "helanak-icon-270.png",
+      "width": 270,
+      "height": 270
+    },
+    {
+      "file": "helanak-icon-512.png",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "file": "helanak-symbol-104.png",
+      "width": 104,
+      "height": 69
+    },
+    {
+      "file": "helanak-logo-no-tagline-360.png",
+      "width": 360,
+      "height": 250
+    },
+    {
+      "file": "helanak-logo-with-name-and-tagline-560.png",
+      "width": 560,
+      "height": 445
+    }
+  ],
+  "svg_artwork_unchanged": true,
+  "colors": {
+    "logo": "#FF4E00",
+    "icon_canvas": "#FAF1DE"
+  }
+}

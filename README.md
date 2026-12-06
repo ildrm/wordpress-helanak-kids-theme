@@ -4,10 +4,10 @@ Persian/English WooCommerce theme and companion plugin, developed against the
 local XAMPP clone at **http://localhost/wp/**.
 
 - `wp-helanak-kids-theme/` — presentation, accessible shopping interactions,
-  responsive layouts, and animated animal companions. Version **0.7.13**.
+  responsive layouts, and animated animal companions. Version **0.7.17**.
 - `helanak-core-plugin/` — product taxonomies, safety data, badges, language
   metadata, shipping eligibility, store forms, and generated image formats.
-  Version **0.3.5**.
+  Version **0.4.6**.
 
 The XAMPP installation uses junctions to these two source directories. Saved
 changes appear locally without a build step. With the user's explicit approval,

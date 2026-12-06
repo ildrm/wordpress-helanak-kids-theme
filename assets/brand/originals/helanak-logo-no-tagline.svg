@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="196 172 732 508" width="732" height="508" color="#FF4E00" role="img" aria-labelledby="logo-title">
+<title id="logo-title">Helanak — Life's Sweetest Beginning</title>
+<g id="symbol" fill="currentColor">
+<path d="M392 396 V236 C392 214 409 196 432 196 C454 196 472 213 472 236 V284 C493 297 519 306 550 307 C581 306 607 297 628 284 V236 C628 213 646 196 668 196 C691 196 708 214 708 236 V396 C708 407 701 416 689 417 H665 C650 417 641 408 641 393 V317 C612 343 583 361 550 362 C517 361 488 343 459 317 V393 C459 408 450 417 435 417 H411 C399 416 392 407 392 396 Z"/>
+<path d="M325 371 C333 360 347 358 358 368 C406 412 472 445 550 445 C628 445 694 412 742 368 C753 358 767 360 775 371 C784 382 781 395 771 404 C714 457 635 486 550 486 C465 486 386 457 329 404 C319 395 316 382 325 371 Z"/>
+</g>
+<g id="wordmark" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+<path id="H" d="M234 566 V644 M300 566 V644 M234 604 H300"/>
+<path id="E" d="M392 566 H342 V644 H392 M342 604 H383"/>
+<path id="L" d="M427 566 V644 H472"/>
+<path id="A1" d="M501 644 L540 566 L580 644 M515 628 H566"/>
+<path id="N" d="M614 644 V566 L679 644 V566"/>
+<path id="A2" d="M713 644 L752 566 L792 644 M727 628 H778"/>
+<path id="K" d="M828 566 V644 M890 566 L843 606 L891 644"/>
+</g>
+</svg>

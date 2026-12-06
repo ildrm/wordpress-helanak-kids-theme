@@ -10,12 +10,13 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'HELANAK_THEME_VERSION', '0.7.13' );
+define( 'HELANAK_THEME_VERSION', '0.7.17' );
 define( 'HELANAK_THEME_DIR', get_template_directory() );
 define( 'HELANAK_THEME_URI', get_template_directory_uri() );
 
 require_once HELANAK_THEME_DIR . '/inc/class-theme-setup.php';
 require_once HELANAK_THEME_DIR . '/inc/class-assets.php';
+require_once HELANAK_THEME_DIR . '/inc/class-branding.php';
 require_once HELANAK_THEME_DIR . '/inc/class-blog-query.php';
 require_once HELANAK_THEME_DIR . '/inc/class-customizer.php';
 require_once HELANAK_THEME_DIR . '/inc/class-season-engine.php';
@@ -32,9 +33,11 @@ require_once HELANAK_THEME_DIR . '/inc/class-shipping-goal.php';
 require_once HELANAK_THEME_DIR . '/inc/class-celebration.php';
 require_once HELANAK_THEME_DIR . '/inc/class-locale-digits.php';
 require_once HELANAK_THEME_DIR . '/inc/template-tags.php';
+require_once HELANAK_THEME_DIR . '/inc/content-copy.php';
 
 Helanak_Theme_Setup::init();
 Helanak_Theme_Assets::init();
+Helanak_Theme_Branding::init();
 Helanak_Theme_Blog_Query::init();
 Helanak_Theme_Customizer::init();
 Helanak_Season_Engine::init();
