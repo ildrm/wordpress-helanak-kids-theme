@@ -3,14 +3,18 @@
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 function helanak_content_text( string $key, string $fallback ): string {
-	return class_exists( 'Helanak_Core_Content_Translations' ) ? Helanak_Core_Content_Translations::site_text( $key, $fallback ) : $fallback;
+	if ( ! class_exists( 'Helanak_Core_Content_Translations' ) ) {
+		return $fallback;
+	}
+	$value = Helanak_Core_Content_Translations::site_text( $key, $fallback );
+	return 'copy_ec79bb0af7' === $key && '' === trim( $value ) ? $fallback : $value;
 }
 
 add_filter( 'helanak_site_text_fields', static function ( array $fields ): array {
 	return array_merge( $fields, array(
 		'copy_4984dd743e' => "Life's Sweetest Beginning...",
-		'brand_tagline' => "Life's Sweetest Beginning",
-		'copy_ec79bb0af7' => 'Clothes and toys your kids will actually love',
+		'brand_tagline' => "Life's Sweetest Beginning...",
+		'copy_ec79bb0af7' => 'Chosen with love to be by your side in life’s most beautiful moments',
 		'copy_5a1077ee9f' => 'Explore clothes and toys by age, category, and the details that matter to your family.',
 		'copy_6f16cbc94c' => 'Join the helanak club',
 		'copy_c1c921665f' => 'New arrivals and little discoveries, delivered to your inbox.',

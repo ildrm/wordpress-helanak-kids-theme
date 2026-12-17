@@ -1,12 +1,17 @@
 {
-  "originals_sha256": {
-    "helanak-symbol.svg": "805b27867c0d68426c49b7c0947c3b93dbc99e9d4c75c7f197f96ffb9d125afa",
-    "helanak-symbol.png": "89acf25759675236ae73a02d2049dbd54efc56bcc71bac104263203dc5d6ee26",
-    "helanak-logo-no-tagline.svg": "1d15658d42901f3be7a3516ed670e3efe787369e018bfafbc593b76c397788d6",
-    "helanak-logo-no-tagline.png": "2186b855a7b14a83b89bb69b7549f62dd2621df9e0287f0ee1b314798a0667a0",
-    "helanak-logo-with-name-and-tagline.svg": "871131e7c7bf2b246ae18ff441ec2da6adfe84d936029ebb023bc9bb6dda8ead",
-    "helanak-logo-with-name-and-tagline.png": "3b418311716984e20c0f7649d31445e537793962aa3c4bc1a99d80595aa68040"
+  "source": "originals/2026-12-08/helanak-final.ai",
+  "source_sha256": "fe4cb78d04acfe00493fd96e0a98e89335d98577b7423476913606410b5714e6",
+  "artboards_reviewed": 5,
+  "approved_vector_paths": 8,
+  "color": "#ff4e00",
+  "taglines": {
+    "fa": "برای شروع قشنگ‌ترین قصه زندگی...",
+    "en": "Life's Sweetest Beginning..."
   },
+  "fonts": [
+    "Vazirmatn",
+    "Poppins"
+  ],
   "exports": [
     {
       "file": "helanak-icon-16.png",
@@ -46,22 +51,55 @@
     {
       "file": "helanak-symbol-104.png",
       "width": 104,
-      "height": 69
+      "height": 76
     },
     {
       "file": "helanak-logo-no-tagline-360.png",
       "width": 360,
-      "height": 250
+      "height": 247
     },
     {
       "file": "helanak-logo-with-name-and-tagline-560.png",
       "width": 560,
-      "height": 445
+      "height": 450
+    },
+    {
+      "file": "helanak-logo-persian-tagline-560.png",
+      "width": 560,
+      "height": 453
+    },
+    {
+      "file": "helanak-logo-fa-no-tagline-360.png",
+      "width": 360,
+      "height": 234
+    },
+    {
+      "file": "helanak-logo-fa-with-tagline-560.png",
+      "width": 560,
+      "height": 432
     }
   ],
-  "svg_artwork_unchanged": true,
-  "colors": {
-    "logo": "#FF4E00",
-    "icon_canvas": "#FAF1DE"
+  "files": {
+    "helanak-favicon.ico": "9394014a94939fc7f74e792d77415cfe20027068bce9dd04c9d6a1859c5c01ad",
+    "helanak-favicon.svg": "1b5282d4bcc1e75220500ed8ffda63db1291aac28520d3d13cbcecae9f61861a",
+    "helanak-icon-16.png": "b7bc3c34edd563be8d8949a49b1f05bccce84758114d1d251fa6aead5f4bccc2",
+    "helanak-icon-180.png": "2c9c7e12efe52e44784b02d785ad90c3fce92e151cd4b6121711c688e7a4bc7a",
+    "helanak-icon-192.png": "8ffa12ffe3a6fbc235769ffeac5f138516a1e8d30557750f6fb208cc33618d07",
+    "helanak-icon-270.png": "a1c85577c009bad0a47ef71d0a2fb3562e1e64129767470247f1f52e210b9de8",
+    "helanak-icon-32.png": "acc46b3e217a8d7599d8a68d081741b2ca4abe783f1beb88dd35381ca07919b3",
+    "helanak-icon-48.png": "1ea7108d25f1775ed5552ebd7b4c0b7dcbb131b0408da7a57b24bec8d3849325",
+    "helanak-icon-512.png": "b9c25bbb393db42ec8fd8c6d343911c7cfff8f81b2fd1865976edde79e9dad45",
+    "helanak-logo-fa-no-tagline-360.png": "61ac3c1577d7cd9b5c59b9bb3768c923c310e41a3418ab5fab4d8087079f7165",
+    "helanak-logo-fa-no-tagline.svg": "289d1dadcd5a83ff2b8fd80d04616e107daf062136dacaa845ef0c67bf5bded0",
+    "helanak-logo-fa-with-tagline-560.png": "759b2fcae417f92f362572e3a0d99a93c1a1dbd405483812fc134a2f1d5dfde0",
+    "helanak-logo-fa-with-tagline.svg": "9b3d3c42a7bc4f771cae680c6e3d4baec2be1e7062433be9e71cdd6b1de710b2",
+    "helanak-logo-no-tagline-360.png": "7415a142143dde6dd4f19fe948ff7613a4797265feb432fbe8e0d7219f51a839",
+    "helanak-logo-no-tagline.svg": "4128a57ef6a80b1f440729d67ddce0233e8f8ed368bee5f1c7176166288ba78f",
+    "helanak-logo-persian-tagline-560.png": "d3be1c7cc2948b539fc5a31efa3ba0c2874d8889921faa498d066cb0925ec9f1",
+    "helanak-logo-persian-tagline.svg": "2bef7667eaba00efc2e74d67910dc8db00a29a96440eaf04578614287593fb3e",
+    "helanak-logo-with-name-and-tagline-560.png": "8020cfff2559788feb6f8017e072ce823e96eb82556761a8c2eb49231ab1b67e",
+    "helanak-logo-with-name-and-tagline.svg": "b465fe015ff27e1695231e91a4243ebe2870be19b03c76db952de46dcb82ae69",
+    "helanak-symbol-104.png": "290263a3504393fe7b4c0d0e06c70fb12522e62298835ab4e88f94f316dc0bd0",
+    "helanak-symbol.svg": "5ae4a625e06da8b8672e8be2f4bf0229f0236c29574d339dea605ae02d1acae8"
   }
 }

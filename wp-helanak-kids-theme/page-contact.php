@@ -7,8 +7,8 @@ $helanak_values = $helanak_form['values'];
 $helanak_errors = $helanak_form['errors'];
 $helanak_status = $helanak_form['status'];
 $helanak_public_email = sanitize_email( get_theme_mod( 'helanak_contact_email', '' ) );
-$helanak_phone = get_theme_mod( 'helanak_contact_phone', '' );
-$helanak_address = helanak_content_text( 'contact_address', get_theme_mod( 'helanak_contact_address', '' ) );
+$helanak_phone = Helanak_Theme_Branding::contact_phone();
+$helanak_address = Helanak_Theme_Branding::contact_address();
 $helanak_hours = helanak_content_text( 'contact_hours', get_theme_mod( 'helanak_contact_hours', '' ) );
 get_header();
 ?>
@@ -39,7 +39,7 @@ get_header();
 			<aside class="helanak-contact-info">
 				<h2><?php echo esc_html( helanak_content_text( 'copy_27648ccc93', __( 'A little help, when you need it', 'wp-helanak-kids-theme' ) ) ); ?></h2><p><?php esc_html_e( 'Include your order number if you are asking about an order. Please keep payment details out of your message.', 'wp-helanak-kids-theme' ); ?></p>
 				<?php if ( $helanak_public_email && is_email( $helanak_public_email ) ) : ?><div class="helanak-contact-card"><span><span class="helanak-contact-card__label"><?php esc_html_e( 'Email', 'wp-helanak-kids-theme' ); ?></span><a class="helanak-contact-card__value" href="<?php echo esc_url( 'mailto:' . $helanak_public_email ); ?>"><?php echo esc_html( $helanak_public_email ); ?></a></span></div><?php endif; ?>
-				<?php if ( $helanak_phone ) : ?><div class="helanak-contact-card"><span><span class="helanak-contact-card__label"><?php esc_html_e( 'Phone', 'wp-helanak-kids-theme' ); ?></span><a class="helanak-contact-card__value" dir="ltr" href="<?php echo esc_url( 'tel:' . preg_replace( '/[^0-9+]/', '', $helanak_phone ) ); ?>"><?php echo esc_html( $helanak_phone ); ?></a></span></div><?php endif; ?>
+				<?php if ( $helanak_phone ) : ?><div class="helanak-contact-card"><span><span class="helanak-contact-card__label"><?php esc_html_e( 'Phone', 'wp-helanak-kids-theme' ); ?></span><a class="helanak-contact-card__value" dir="ltr" href="<?php echo esc_url( Helanak_Theme_Branding::contact_phone_url() ); ?>"><?php echo esc_html( $helanak_phone ); ?></a></span></div><?php endif; ?>
 				<?php if ( $helanak_address ) : ?><div class="helanak-contact-card"><span><span class="helanak-contact-card__label"><?php esc_html_e( 'Address', 'wp-helanak-kids-theme' ); ?></span><span class="helanak-contact-card__value"><?php echo nl2br( esc_html( $helanak_address ) ); ?></span></span></div><?php endif; ?>
 				<?php if ( $helanak_hours ) : ?><div class="helanak-contact-card"><span><span class="helanak-contact-card__label"><?php esc_html_e( 'Support hours', 'wp-helanak-kids-theme' ); ?></span><span class="helanak-contact-card__value"><?php echo esc_html( $helanak_hours ); ?></span></span></div><?php endif; ?>
 				<div class="helanak-contact-companion"><?php helanak_character( 'elephant', array( 'scale' => .65, 'wave' => true ) ); ?></div>

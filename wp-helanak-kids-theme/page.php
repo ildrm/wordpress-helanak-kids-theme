@@ -14,9 +14,10 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 get_header();
+$helanak_is_account = function_exists( 'is_account_page' ) && is_account_page();
 ?>
 
-<main id="helanak-main" class="helanak-main">
+<main id="helanak-main" class="helanak-main<?php if ( $helanak_is_account ) : ?> helanak-account<?php endif; ?>">
 	<div class="helanak-container">
 
 		<?php

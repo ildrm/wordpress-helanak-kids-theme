@@ -14,15 +14,15 @@ msgstr ""
 msgid "Footer"
 msgstr "پاورقی"
 
-#: footer.php:23
+#: footer.php:40
 msgid "All rights reserved."
 msgstr "تمامی حقوق محفوظ است."
 
-#: footer.php:32
+#: footer.php:49
 msgid "Open cart"
 msgstr "باز کردن سبد خرید"
 
-#: footer.php:39 inc/class-assets.php:130
+#: footer.php:56 inc/class-assets.php:130
 msgid "Close"
 msgstr "بستن"
 
@@ -30,30 +30,30 @@ msgstr "بستن"
 msgid "WP Helanak Kids Theme requires WooCommerce to be installed and active."
 msgstr "قالب «WP Helanak Kids» به نصب و فعال بودن ووکامرس نیاز دارد."
 
-#: header.php:31 header.php:50 header.php:51 inc/class-customizer.php:237
+#: header.php:32 header.php:57 header.php:58 inc/class-customizer.php:273
 msgid "Primary"
 msgstr "اصلی"
 
-#: header.php:34 header.php:36
+#: header.php:35 header.php:37
 msgid "Search products"
 msgstr "جستجوی محصولات"
 
 msgid "Search for toys, clothes…"
 msgstr "جستجوی اسباب‌بازی، لباس…"
 
-#: header.php:38
+#: header.php:39
 msgid "Language"
 msgstr "زبان"
 
-#: header.php:45 inc/class-assets.php:129 woocommerce/archive-product.php:97
+#: header.php:52 inc/class-assets.php:129 woocommerce/archive-product.php:97
 msgid "Wishlist"
 msgstr "علاقه‌مندی‌ها"
 
-#: header.php:46
+#: header.php:53
 msgid "Cart"
 msgstr "سبد خرید"
 
-#: header.php:47
+#: header.php:54
 msgid "Menu"
 msgstr "منو"
 
@@ -221,31 +221,31 @@ msgstr ""
 "رنگ‌های فصل، نمایش شخصیت‌ها و کلیدهای روشن/خاموش هر بخش برای فروشگاه هلانک "
 "کیدز."
 
-#: inc/class-customizer.php:150
+#: inc/class-customizer.php:151
 msgid "Homepage & Site Sections"
 msgstr "صفحه‌ی اصلی و بخش‌های سایت"
 
-#: inc/class-customizer.php:151
+#: inc/class-customizer.php:152
 msgid "Show or hide entire storefront sections."
 msgstr "نمایش یا پنهان‌سازی کامل بخش‌های فروشگاه."
 
-#: inc/class-customizer.php:158
+#: inc/class-customizer.php:159
 msgid "Product Card Details"
 msgstr "جزئیات کارت محصول"
 
-#: inc/class-customizer.php:159
+#: inc/class-customizer.php:160
 msgid "Show or hide individual small details on every product card."
 msgstr "نمایش یا پنهان‌سازی جزئیات کوچک روی هر کارت محصول."
 
-#: inc/class-customizer.php:184
+#: inc/class-customizer.php:220
 msgid "Season Engine"
 msgstr "موتور فصل"
 
-#: inc/class-customizer.php:196
+#: inc/class-customizer.php:232
 msgid "Mode"
 msgstr "حالت"
 
-#: inc/class-customizer.php:197
+#: inc/class-customizer.php:233
 msgid ""
 "Automatic derives the season from today's date at the site timezone. Manual "
 "lets you pin one season year-round."
@@ -253,27 +253,27 @@ msgstr ""
 "حالت خودکار فصل را از تاریخ امروز بر اساس منطقه‌ی زمانی سایت تعیین می‌کند. "
 "حالت دستی به شما امکان می‌دهد یک فصل را برای تمام سال ثابت کنید."
 
-#: inc/class-customizer.php:199
+#: inc/class-customizer.php:235
 msgid "Automatic (by date)"
 msgstr "خودکار (بر اساس تاریخ)"
 
-#: inc/class-customizer.php:200
+#: inc/class-customizer.php:236
 msgid "Manual"
 msgstr "دستی"
 
-#: inc/class-customizer.php:201
+#: inc/class-customizer.php:237
 msgid "Campaign (season + event layer)"
 msgstr "کمپین (فصل + رویداد)"
 
-#: inc/class-customizer.php:213
+#: inc/class-customizer.php:249
 msgid "Manual season"
 msgstr "فصل دستی"
 
-#: inc/class-customizer.php:225
+#: inc/class-customizer.php:261
 msgid "Campaign name"
 msgstr "نام کمپین"
 
-#: inc/class-customizer.php:226
+#: inc/class-customizer.php:262
 msgid ""
 "e.g. \"Back to School\", \"Eid\", \"Black Friday\". Layers on top of the "
 "base season as a data-campaign attribute for campaign-specific CSS/banners; "
@@ -283,39 +283,39 @@ msgstr ""
 "campaign روی فصل پایه افزوده می‌شود تا برای CSS/بنرهای مخصوص کمپین استفاده "
 "شود؛ جایگزین پالت رنگی فصل نمی‌شود."
 
-#: inc/class-customizer.php:232
+#: inc/class-customizer.php:268
 msgid "Colors"
 msgstr "رنگ‌ها"
 
-#: inc/class-customizer.php:238
+#: inc/class-customizer.php:274
 msgid "Secondary"
 msgstr "رنگ دوم"
 
-#: inc/class-customizer.php:239
+#: inc/class-customizer.php:275
 msgid "Accent"
 msgstr "رنگ تأکیدی"
 
 #. translators: 1: season label, 2: color token (Primary/Secondary/Accent)
-#: inc/class-customizer.php:256
+#: inc/class-customizer.php:292
 #, php-format
 msgid "%1$s — %2$s"
 msgstr "%1$s — %2$s"
 
 #. translators: %s: token name, e.g. Background
-#: inc/class-customizer.php:279
+#: inc/class-customizer.php:315
 #, php-format
 msgid "Shared — %s"
 msgstr "مشترک — %s"
 
-#: inc/class-customizer.php:290
+#: inc/class-customizer.php:326
 msgid "Character Engine"
 msgstr "موتور شخصیت‌ها"
 
-#: inc/class-customizer.php:302
+#: inc/class-customizer.php:338
 msgid "Show mascot characters at all"
 msgstr "نمایش شخصیت‌های ماسکوت به‌طور کلی"
 
-#: inc/class-customizer.php:303
+#: inc/class-customizer.php:339
 msgid ""
 "Master switch. Turning this off hides every character regardless of the per-"
 "character toggles below."
@@ -323,11 +323,11 @@ msgstr ""
 "کلید اصلی. خاموش کردن آن همه‌ی شخصیت‌ها را صرف‌نظر از کلیدهای جداگانه‌ی زیر "
 "پنهان می‌کند."
 
-#: inc/class-customizer.php:314
+#: inc/class-customizer.php:350
 msgid "Ambient seasonal particles"
 msgstr "ذرات فصلی محیطی"
 
-#: inc/class-customizer.php:315
+#: inc/class-customizer.php:351
 msgid ""
 "Falling petals/leaves/snow etc. Always off when the visitor has prefers-"
 "reduced-motion enabled, regardless of this setting."
@@ -335,11 +335,11 @@ msgstr ""
 "گلبرگ/برگ/برف در حال ریزش و مانند آن. در صورت فعال بودن prefers-reduced-"
 "motion برای بازدیدکننده، صرف‌نظر از این تنظیم همیشه خاموش است."
 
-#: inc/class-customizer.php:326
+#: inc/class-customizer.php:362
 msgid "Context-aware idle behaviors"
 msgstr "رفتارهای هوشمند در حالت بی‌کاری"
 
-#: inc/class-customizer.php:327
+#: inc/class-customizer.php:363
 msgid ""
 "Dog hops on add-to-cart, cat sleeps when idle, a bird flies past on scroll, "
 "etc. (spec section 8.4)."
@@ -347,16 +347,16 @@ msgstr ""
 "سگ هنگام افزودن به سبد می‌پرد، گربه هنگام بی‌کاری می‌خوابد، پرنده هنگام "
 "اسکرول پرواز می‌کند و مانند آن (بخش ۸.۴ مشخصات)."
 
-#: inc/class-customizer.php:372
+#: inc/class-customizer.php:408
 msgid "Layout"
 msgstr "چیدمان"
 
-#: inc/class-customizer.php:384
+#: inc/class-customizer.php:420
 msgid "Content max width (px)"
 msgstr "حداکثر عرض محتوا (پیکسل)"
 
 #. translators: %s: sm/md/lg radius key
-#: inc/class-customizer.php:400
+#: inc/class-customizer.php:436
 #, php-format
 msgid "Corner radius — %s (px)"
 msgstr "شعاع گوشه — %s (پیکسل)"
@@ -423,7 +423,7 @@ msgstr "ممنون — پیام شما برای ما ارسال شد. به‌ز�
 msgid "Name"
 msgstr "نام"
 
-#: inc/class-customizer.php:170 page-contact.php:34 page-contact.php:41
+#: inc/class-customizer.php:171 page-contact.php:34 page-contact.php:41
 msgid "Email"
 msgstr "ایمیل"
 
@@ -439,15 +439,15 @@ msgstr "پیام"
 msgid "Send message"
 msgstr "ارسال پیام"
 
-#: inc/class-customizer.php:171 page-contact.php:42
+#: inc/class-customizer.php:172 page-contact.php:42
 msgid "Phone"
 msgstr "تلفن"
 
-#: inc/class-customizer.php:172 page-contact.php:43
+#: inc/class-customizer.php:176 page-contact.php:43
 msgid "Address"
 msgstr "آدرس"
 
-#: inc/class-customizer.php:173 page-contact.php:44
+#: inc/class-customizer.php:177 page-contact.php:44
 msgid "Support hours"
 msgstr "ساعات پاسخ‌گویی"
 
@@ -512,10 +512,6 @@ msgstr "با دوستان ما آشنا شوید"
 #: template-parts/section-friends-parade.php:9
 msgid "The little companions who play along while you shop"
 msgstr "همراهان کوچکی که در فروشگاه با شما بازی می‌کنند"
-
-#: template-parts/section-hero.php:87
-msgid "Clothes and toys your kids will actually love"
-msgstr "لباس و اسباب‌بازی‌هایی که بچه‌های شما واقعاً دوست خواهند داشت"
 
 #: template-parts/section-hero.php:91
 msgid "Shop now"
@@ -677,7 +673,7 @@ msgstr "مشاهده فروشگاه"
 msgid "Search"
 msgstr "جستجو"
 
-#: 404.php:36 header.php:35
+#: 404.php:36 header.php:36
 msgid "Search for toys, clothes…"
 msgstr "جستجوی اسباب‌بازی، لباس…"
 
@@ -727,7 +723,7 @@ msgstr "محصولی یافت نشد"
 msgid "Recently viewed"
 msgstr "بازدیدهای اخیر"
 
-#: footer.php:43
+#: footer.php:60
 msgid "Your cart is napping — nothing in it yet."
 msgstr "سبد خرید شما خواب است — هنوز چیزی داخلش نیست."
 
@@ -735,19 +731,19 @@ msgstr "سبد خرید شما خواب است — هنوز چیزی داخلش 
 msgid "Clear filters"
 msgstr "پاک کردن فیلترها"
 
-#: footer.php:37
+#: footer.php:54
 msgid "Your cart"
 msgstr "سبد خرید شما"
 
-#: footer.php:44
+#: footer.php:61
 msgid "Start shopping"
 msgstr "شروع خرید"
 
-#: page.php:49
+#: page.php:50
 msgid "Your little treasures are waiting — almost home!"
 msgstr "گنجینه‌های کوچک شما منتظرند — چیزی نمانده!"
 
-#: page.php:51
+#: page.php:52
 msgid "Almost there! Just a few details and the fun is on its way."
 msgstr "چیزی نمانده! فقط چند مورد دیگر تا شادی راهی شود."
 
@@ -778,7 +774,7 @@ msgstr ""
 msgid "Helanak"
 msgstr "هلانک"
 
-#: footer.php:22 header.php:20 inc/class-assets.php:124
+#: footer.php:39 header.php:21 inc/class-assets.php:124
 msgid "Pause animations"
 msgstr "توقف حرکت‌ها"
 
@@ -786,7 +782,7 @@ msgstr "توقف حرکت‌ها"
 msgid "Little discoveries for every stage of growing up"
 msgstr "کشف‌های کوچک در هر مرحله از بزرگ‌شدن"
 
-#: header.php:16
+#: header.php:17
 msgid "Skip to content"
 msgstr "پرش به محتوا"
 
@@ -835,23 +831,15 @@ msgstr "لاک‌پشت"
 msgid "Elephant"
 msgstr "فیل"
 
-#: inc/class-customizer.php:168
+#: inc/class-customizer.php:169
 msgid "Public contact details"
 msgstr "اطلاعات تماس عمومی"
 
-#: inc/class-customizer.php:168
-msgid ""
-"Only details entered here are shown publicly. The site administrator email "
-"stays private."
-msgstr ""
-"فقط اطلاعاتی که اینجا وارد می‌کنید عمومی می‌شود. ایمیل مدیر سایت خصوصی "
-"می‌ماند."
-
-#: inc/class-customizer.php:331
+#: inc/class-customizer.php:367
 msgid "Surprise animal visitors"
 msgstr "مهمان‌های حیوانی غافلگیرکننده"
 
-#: inc/class-customizer.php:331
+#: inc/class-customizer.php:367
 msgid ""
 "A matching animal friend joins the seasonal hero. It never covers shopping "
 "controls."
@@ -927,10 +915,6 @@ msgstr "یک دوست را برای سلام‌کردن انتخاب کنید."
 #: template-parts/section-friends-parade.php:18
 msgid "Surprise me"
 msgstr "غافلگیرم کن"
-
-#: template-parts/section-hero.php:86
-msgid "A little joy for every day"
-msgstr "شادی‌های کوچک برای هر روز"
 
 #: template-parts/section-hero.php:88
 msgid ""
@@ -1090,7 +1074,7 @@ msgstr "محصولات تخفیف‌دار"
 msgid "Subcategories"
 msgstr "زیردسته‌ها"
 
-#: footer.php:19
+#: footer.php:36
 msgid "E-Namad electronic trust seal"
 msgstr "نماد اعتماد الکترونیکی"
 
@@ -1100,23 +1084,89 @@ msgstr "نماد اعتماد الکترونیکی"
 msgid "Toggle submenu for %s"
 msgstr "باز و بسته کردن زیرمنوی %s"
 
-#: inc/content-copy.php:28
+#: inc/content-copy.php:33
 msgid "Helanak | Baby & Kids Store"
 msgstr "هلانک | فروشگاه کودک و نوزاد"
 
-#: inc/content-copy.php:29
+#: inc/content-copy.php:34
 msgid ""
 "Discover baby clothing, bedding, toys and everyday essentials at Helanak."
 msgstr ""
 "لباس نوزاد، رختخواب، اسباب‌بازی و ملزومات روزمرهٔ کودک را در هلانک ببینید."
 
-#: inc/content-copy.php:11
+#: inc/class-branding.php:28 template-parts/section-hero.php:86
 msgid "Life's Sweetest Beginning..."
 msgstr "برای شروع قشنگ‌ترین قصه زندگی..."
 
-#: inc/content-copy.php:12
-msgid "Life's Sweetest Beginning"
-msgstr "برای شروع قشنگ‌ترین قصه زندگی"
+#: inc/class-branding.php:47 inc/class-customizer.php:181
+msgid "No. 93, Jannat 1, Jannat Street, Shirvan, Iran"
+msgstr "شیروان، خیابان جنت، جنت ۱، پلاک ۹۳"
+
+#: inc/class-customizer.php:169
+msgid ""
+"Store address and phone appear in the footer and on the contact page. Edit "
+"translated addresses in WooCommerce > Bilingual content. The site "
+"administrator email stays private."
+msgstr ""
+"نشانی و تلفن فروشگاه در فوتر و صفحهٔ تماس نمایش داده می‌شوند. ترجمهٔ نشانی "
+"را در ووکامرس ← محتوای دوزبانه ویرایش کنید. ایمیل مدیر سایت خصوصی می‌ماند."
+
+#: inc/class-customizer.php:192
+msgid "Homepage text"
+msgstr "متن صفحهٔ اصلی"
+
+#. translators: %s: Link to the bilingual text editor.
+#: inc/class-customizer.php:197
+#, php-format
+msgid "Edit other storefront text in %s."
+msgstr "متن‌های دیگر فروشگاه را در %s ویرایش کنید."
+
+#: inc/class-customizer.php:198
+msgid "WooCommerce → Bilingual content"
+msgstr "ووکامرس ← محتوای دوزبانه"
+
+#: inc/class-customizer.php:204 template-parts/section-hero.php:87
+msgid "Chosen with love to be by your side in life’s most beautiful moments"
+msgstr "با عشق انتخاب کرده‌ایم تا در زیباترین لحظه های زندگی، همراهتان باشیم"
+
+#: inc/class-customizer.php:212
+msgid "Homepage headline (Persian)"
+msgstr "تیتر اصلی صفحهٔ نخست (فارسی)"
+
+#: inc/class-customizer.php:212
+msgid "Homepage headline (English)"
+msgstr "تیتر اصلی صفحهٔ نخست (انگلیسی)"
+
+#: footer.php:29 inc/class-customizer.php:173
+msgid "Instagram"
+msgstr "اینستاگرام"
+
+#: header.php:49
+msgid "Account"
+msgstr "حساب من"
+
+#: header.php:49
+msgid "Log in"
+msgstr "ورود"
+
+#~ msgid "Clothes and toys your kids will actually love"
+#~ msgstr "لباس و اسباب‌بازی‌هایی که بچه‌های شما واقعاً دوست خواهند داشت"
+
+#~ msgid "Store contact"
+#~ msgstr "اطلاعات فروشگاه"
+
+#~ msgid ""
+#~ "Only details entered here are shown publicly. The site administrator email "
+#~ "stays private."
+#~ msgstr ""
+#~ "فقط اطلاعاتی که اینجا وارد می‌کنید عمومی می‌شود. ایمیل مدیر سایت خصوصی "
+#~ "می‌ماند."
+
+#~ msgid "A little joy for every day"
+#~ msgstr "شادی‌های کوچک برای هر روز"
+
+#~ msgid "Life's Sweetest Beginning"
+#~ msgstr "برای شروع قشنگ‌ترین قصه زندگی"
 
 #~ msgid "Shop by world"
 #~ msgstr "خرید بر اساس دنیا"

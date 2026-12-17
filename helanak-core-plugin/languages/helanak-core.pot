@@ -2,17 +2,17 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Helanak Core 0.4.1\n"
+"Project-Id-Version: Helanak Core 0.4.7\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/helanak-core-plugin\n"
-"POT-Creation-Date: 2026-12-05T23:12:00+01:00\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Domain: helanak-core\n"
+"POT-Creation-Date: 2026-12-14T20:02:40+01:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: helanak-core\n"
 
 #. Plugin Name of the plugin
 #: helanak-core.php
@@ -27,11 +27,7 @@ msgstr ""
 
 #. Description of the plugin
 #: helanak-core.php
-msgid ""
-"Store data and rules for Helanak Kids: age ranges, product safety, badges, "
-"languages, shipping eligibility, store forms, image optimization, and "
-"WooCommerce HPOS compatibility. Storefront presentation belongs to the "
-"Helanak theme."
+msgid "Store data and rules for Helanak Kids: age ranges, product safety, badges, languages, shipping eligibility, store forms, image optimization, and WooCommerce HPOS compatibility. Storefront presentation belongs to the Helanak theme."
 msgstr ""
 
 #. Author of the plugin
@@ -39,19 +35,23 @@ msgstr ""
 msgid "Helanak"
 msgstr ""
 
-#: includes/class-age-taxonomy.php:73 includes/class-age-taxonomy.php:76
+#: includes/class-age-taxonomy.php:73
+#: includes/class-age-taxonomy.php:76
 msgid "Age Range"
 msgstr ""
 
-#: includes/class-age-taxonomy.php:75 includes/class-age-taxonomy.php:77
+#: includes/class-age-taxonomy.php:75
+#: includes/class-age-taxonomy.php:77
 msgid "Age Ranges"
 msgstr ""
 
-#: includes/class-age-taxonomy.php:212 includes/class-badge-engine.php:231
+#: includes/class-age-taxonomy.php:212
+#: includes/class-badge-engine.php:231
 msgid "English label"
 msgstr ""
 
-#: includes/class-age-taxonomy.php:213 includes/class-badge-engine.php:232
+#: includes/class-age-taxonomy.php:213
+#: includes/class-badge-engine.php:232
 #: includes/class-badge-engine.php:284
 msgid "Persian label"
 msgstr ""
@@ -64,15 +64,18 @@ msgstr ""
 msgid "Persian subtitle"
 msgstr ""
 
-#: includes/class-age-taxonomy.php:216 includes/class-category-theme.php:118
+#: includes/class-age-taxonomy.php:216
+#: includes/class-category-theme.php:118
 msgid "Icon or emoji"
 msgstr ""
 
-#: includes/class-age-taxonomy.php:217 includes/class-category-theme.php:119
+#: includes/class-age-taxonomy.php:217
+#: includes/class-category-theme.php:119
 msgid "Gradient start color"
 msgstr ""
 
-#: includes/class-age-taxonomy.php:218 includes/class-category-theme.php:120
+#: includes/class-age-taxonomy.php:218
+#: includes/class-category-theme.php:120
 msgid "Gradient end color"
 msgstr ""
 
@@ -88,7 +91,8 @@ msgstr ""
 msgid "Product Badge"
 msgstr ""
 
-#: includes/class-badge-engine.php:45 includes/class-badge-engine.php:347
+#: includes/class-badge-engine.php:45
+#: includes/class-badge-engine.php:347
 msgid "Badges"
 msgstr ""
 
@@ -100,7 +104,8 @@ msgstr ""
 msgid "Edit Badge"
 msgstr ""
 
-#: includes/class-badge-engine.php:204 includes/class-badge-engine.php:219
+#: includes/class-badge-engine.php:204
+#: includes/class-badge-engine.php:219
 msgid "Helanak Badge Settings"
 msgstr ""
 
@@ -116,7 +121,8 @@ msgstr ""
 msgid "Automatic badge"
 msgstr ""
 
-#: includes/class-badge-engine.php:230 includes/class-badge-engine.php:308
+#: includes/class-badge-engine.php:230
+#: includes/class-badge-engine.php:308
 #: includes/class-badge-engine.php:310
 msgid "Enabled"
 msgstr ""
@@ -126,7 +132,8 @@ msgid "Background"
 msgstr ""
 
 #: includes/class-badge-engine.php:234
-#: includes/class-translation-admin.php:170
+#: includes/class-storefront-copy.php:143
+#: includes/class-translation-admin.php:174
 msgid "Text"
 msgstr ""
 
@@ -155,9 +162,7 @@ msgid "Available for products and storefront display"
 msgstr ""
 
 #: includes/class-badge-engine.php:363
-msgid ""
-"Sale, New, and age-specific badges are automatic. Assign any enabled manual "
-"badges below."
+msgid "Sale, New, and age-specific badges are automatic. Assign any enabled manual badges below."
 msgstr ""
 
 #: includes/class-badge-engine.php:379
@@ -189,9 +194,7 @@ msgid "Hero artwork"
 msgstr ""
 
 #: includes/class-category-theme.php:85
-msgid ""
-"The standard WooCommerce category thumbnail is used as optional hero "
-"artwork."
+msgid "The standard WooCommerce category thumbnail is used as optional hero artwork."
 msgstr ""
 
 #: includes/class-category-theme.php:116
@@ -212,9 +215,7 @@ msgid "English checkout privacy text"
 msgstr ""
 
 #: includes/class-commerce-translations.php:29
-msgid ""
-"Shown in English. Keep the [privacy_policy] placeholder for the policy link."
-" Edit Persian in the standard field above."
+msgid "Shown in English. Keep the [privacy_policy] placeholder for the policy link. Edit Persian in the standard field above."
 msgstr ""
 
 #: includes/class-commerce-translations.php:37
@@ -223,6 +224,36 @@ msgstr ""
 
 #: includes/class-commerce-translations.php:38
 msgid "English payment method description"
+msgstr ""
+
+#: includes/class-content-translations.php:203
+msgid "Helanak | Baby & Kids Store"
+msgstr ""
+
+#. translators: %s: the visitor's search query.
+#: includes/class-content-translations.php:207
+#, php-format
+msgid "Search results for “%s”"
+msgstr ""
+
+#. translators: %d: archive page number.
+#: includes/class-content-translations.php:219
+#, php-format
+msgid "Page %d"
+msgstr ""
+
+#: includes/class-content-translations.php:224
+msgid "Discover baby clothing, bedding, toys and everyday essentials at Helanak."
+msgstr ""
+
+#: includes/class-content-translations.php:227
+msgid "Browse baby clothing, bedding, toys and everyday essentials at Helanak. Find products by category, age and the details that matter to your family."
+msgstr ""
+
+#. translators: %s: product category, tag, age range or brand name.
+#: includes/class-content-translations.php:234
+#, php-format
+msgid "Explore %s at Helanak."
 msgstr ""
 
 #: includes/class-language-switcher.php:55
@@ -242,9 +273,7 @@ msgid "Age suitability note"
 msgstr ""
 
 #: includes/class-product-safety-fields.php:49
-msgid ""
-"Free-text guidance shown on the product page in addition to the Age Range "
-"taxonomy, e.g. \"Not suitable for children under 3 due to small parts.\""
+msgid "Free-text guidance shown on the product page in addition to the Age Range taxonomy, e.g. \"Not suitable for children under 3 due to small parts.\""
 msgstr ""
 
 #: includes/class-product-safety-fields.php:56
@@ -268,15 +297,11 @@ msgid "Material / safety certification"
 msgstr ""
 
 #: includes/class-product-safety-fields.php:75
-msgid ""
-"e.g. \"OEKO-TEX Standard 100\" or \"EN 71-3 tested\". Shown as a trust line "
-"on the product page."
+msgid "e.g. \"OEKO-TEX Standard 100\" or \"EN 71-3 tested\". Shown as a trust line on the product page."
 msgstr ""
 
 #: includes/class-product-safety-fields.php:111
-msgid ""
-"WARNING: Choking hazard — small parts. Not suitable for children under 3 "
-"years."
+msgid "WARNING: Choking hazard — small parts. Not suitable for children under 3 years."
 msgstr ""
 
 #: includes/class-quick-edit-prices.php:30
@@ -288,19 +313,15 @@ msgid "Prices could not be loaded. Try again."
 msgstr ""
 
 #: includes/class-quick-edit-prices.php:32
-msgid ""
-"This product has no variations. Add its sizes or models in the full product "
-"editor first."
+msgid "This product has no variations. Add its sizes or models in the full product editor first."
 msgstr ""
 
 #: includes/class-quick-edit-prices.php:33
-msgid ""
-"Use the full product editor for products with more than 200 variations."
+msgid "Use the full product editor for products with more than 200 variations."
 msgstr ""
 
 #: includes/class-quick-edit-prices.php:34
-msgid ""
-"Enter valid prices. The sale price must be lower than the regular price."
+msgid "Enter valid prices. The sale price must be lower than the regular price."
 msgstr ""
 
 #: includes/class-quick-edit-prices.php:41
@@ -308,9 +329,7 @@ msgid "Variation prices"
 msgstr ""
 
 #: includes/class-quick-edit-prices.php:42
-msgid ""
-"Edit prices separately for each size or model. Only edited rows are saved. "
-"Clear the sale price to remove a discount; existing sale dates are kept."
+msgid "Edit prices separately for each size or model. Only edited rows are saved. Clear the sale price to remove a discount; existing sale dates are kept."
 msgstr ""
 
 #: includes/class-quick-edit-prices.php:44
@@ -334,9 +353,7 @@ msgid "You cannot edit prices for this product."
 msgstr ""
 
 #: includes/class-quick-edit-prices.php:142
-msgid ""
-"Prices changed since you opened Quick Edit. Reopen it to load the latest "
-"prices."
+msgid "Prices changed since you opened Quick Edit. Reopen it to load the latest prices."
 msgstr ""
 
 #: includes/class-quick-edit-prices.php:150
@@ -371,8 +388,52 @@ msgstr ""
 msgid "New contact form message"
 msgstr ""
 
+#: includes/class-storefront-copy.php:59
+msgid "Homepage sections"
+msgstr ""
+
+#: includes/class-storefront-copy.php:60
+msgid "Header, footer and shared controls"
+msgstr ""
+
+#: includes/class-storefront-copy.php:61
+msgid "Shop, products and cart"
+msgstr ""
+
+#: includes/class-storefront-copy.php:62
+msgid "About, contact and other pages"
+msgstr ""
+
+#: includes/class-storefront-copy.php:63
+msgid "Store messages"
+msgstr ""
+
+#. translators: %s: The default text that contains a placeholder such as %%s.
+#: includes/class-storefront-copy.php:103
+#, php-format
+msgid "The placeholders were changed in “%s”. Its previous text was kept."
+msgstr ""
+
+#: includes/class-storefront-copy.php:133
+#: includes/class-translation-admin.php:167
+msgid "Other text on storefront pages"
+msgstr ""
+
+#: includes/class-storefront-copy.php:135
+msgid "Expand a section to edit its text. Leave a field empty to use its default. Keep any formatting placeholders in place."
+msgstr ""
+
+#: includes/class-storefront-copy.php:143
+#: includes/class-translation-admin.php:174
+msgid "Persian"
+msgstr ""
+
+#: includes/class-storefront-copy.php:159
+msgid "Save storefront text"
+msgstr ""
+
 #: includes/class-translation-admin.php:33
-#: includes/class-translation-admin.php:195
+#: includes/class-translation-admin.php:208
 msgid "English title"
 msgstr ""
 
@@ -410,61 +471,55 @@ msgid "English content — Helanak"
 msgstr ""
 
 #: includes/class-translation-admin.php:47
-msgid ""
-"Edit Persian content in the standard fields above. Edit its English version "
-"here. Product IDs, prices, stock and attribute values are shared between "
-"languages."
+msgid "Edit Persian content in the standard fields above. Edit its English version here. Product IDs, prices, stock and attribute values are shared between languages."
 msgstr ""
 
-#: includes/class-translation-admin.php:137
-#: includes/class-translation-admin.php:163
+#: includes/class-translation-admin.php:140
+#: includes/class-translation-admin.php:166
 msgid "Bilingual content"
 msgstr ""
 
-#: includes/class-translation-admin.php:163
-msgid ""
-"Persian uses the standard WordPress fields. Open a product, page, post or "
-"taxonomy term to edit its English content. Attribute identifiers and "
-"variation values stay unchanged."
+#: includes/class-translation-admin.php:166
+msgid "Persian uses the standard WordPress fields. Open a product, page, post or taxonomy term to edit its English content. Attribute identifiers and variation values stay unchanged."
 msgstr ""
 
-#: includes/class-translation-admin.php:165
+#: includes/class-translation-admin.php:169
 msgid "Content translation status"
 msgstr ""
 
-#: includes/class-translation-admin.php:170
+#: includes/class-translation-admin.php:174
 msgid "Storefront text in both languages"
 msgstr ""
 
-#: includes/class-translation-admin.php:170
-msgid "Persian"
-msgstr ""
-
-#: includes/class-translation-admin.php:172
+#: includes/class-translation-admin.php:180
 msgid "Contact address"
 msgstr ""
 
-#: includes/class-translation-admin.php:172
+#: includes/class-translation-admin.php:180
 msgid "Support hours"
 msgstr ""
 
 #: includes/class-translation-admin.php:182
+msgid "Homepage headline"
+msgstr ""
+
+#: includes/class-translation-admin.php:193
 msgid "English attribute labels and custom options"
 msgstr ""
 
-#: includes/class-translation-admin.php:185
+#: includes/class-translation-admin.php:196
 msgid "Attribute label"
 msgstr ""
 
-#: includes/class-translation-admin.php:194
+#: includes/class-translation-admin.php:207
 msgid "English alternative text"
 msgstr ""
 
-#: includes/class-translation-admin.php:196
+#: includes/class-translation-admin.php:209
 msgid "English caption"
 msgstr ""
 
-#: includes/class-translation-admin.php:206
+#: includes/class-translation-admin.php:219
 msgid "English variation description"
 msgstr ""
 
@@ -481,34 +536,5 @@ msgid "Content changed after export. Refresh before updating translations."
 msgstr ""
 
 #: includes/class-woocommerce-notice.php:31
-msgid ""
-"Helanak Core requires WooCommerce to be installed and active. Its taxonomy, "
-"product-field, and badge features are disabled until then."
-msgstr ""
-
-#: includes/class-content-translations.php:203
-msgid "Helanak | Baby & Kids Store"
-msgstr ""
-
-#: includes/class-content-translations.php:207
-msgid "Search results for “%s”"
-msgstr ""
-
-#: includes/class-content-translations.php:219
-msgid "Page %d"
-msgstr ""
-
-#: includes/class-content-translations.php:224
-msgid ""
-"Discover baby clothing, bedding, toys and everyday essentials at Helanak."
-msgstr ""
-
-#: includes/class-content-translations.php:227
-msgid ""
-"Browse baby clothing, bedding, toys and everyday essentials at Helanak. Find"
-" products by category, age and the details that matter to your family."
-msgstr ""
-
-#: includes/class-content-translations.php:234
-msgid "Explore %s at Helanak."
+msgid "Helanak Core requires WooCommerce to be installed and active. Its taxonomy, product-field, and badge features are disabled until then."
 msgstr ""

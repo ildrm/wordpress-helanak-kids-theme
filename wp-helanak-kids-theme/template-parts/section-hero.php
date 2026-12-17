@@ -84,7 +84,7 @@ $helanak_show_butterfly = in_array( $helanak_season, array( 'spring', 'summer' )
 	<div class="helanak-container helanak-hero__grid">
 		<div class="helanak-hero__copy">
 			<span class="helanak-hero__kicker"><?php echo esc_html( helanak_content_text( 'copy_4984dd743e', __( "Life's Sweetest Beginning...", 'wp-helanak-kids-theme' ) ) ); ?></span>
-			<h1><?php echo esc_html( helanak_content_text( 'copy_ec79bb0af7', __( 'Clothes and toys your kids will actually love', 'wp-helanak-kids-theme' ) ) ); ?></h1>
+			<h1><?php echo esc_html( helanak_content_text( 'copy_ec79bb0af7', __( 'Chosen with love to be by your side in life’s most beautiful moments', 'wp-helanak-kids-theme' ) ) ); ?></h1>
 			<p><?php echo esc_html( helanak_content_text( 'copy_5a1077ee9f', __( 'Explore clothes and toys by age, category, and the details that matter to your family.', 'wp-helanak-kids-theme' ) ) ); ?></p>
 			<div class="helanak-hero__actions">
 				<a class="helanak-btn helanak-btn--dark" href="<?php echo esc_url( $helanak_shop_permalink ); ?>">

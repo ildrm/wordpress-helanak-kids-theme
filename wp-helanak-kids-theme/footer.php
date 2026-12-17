@@ -4,7 +4,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 ?>
-<footer class="helanak-site-footer">
+<footer id="helanak-footer" class="helanak-site-footer">
 	<div class="helanak-footer-companions" aria-hidden="true">
 		<?php
 		helanak_character( 'cat', array( 'scale' => .55, 'behavior' => 'sleep', 'class' => 'helanak-character--footer-peek helanak-footer-cat--awake' ) );
@@ -14,16 +14,24 @@ if ( ! defined( 'ABSPATH' ) ) {
 	<div class="helanak-container">
 		<nav class="helanak-nav helanak-nav--footer" aria-label="<?php esc_attr_e( 'Footer', 'wp-helanak-kids-theme' ); ?>"><?php wp_nav_menu( array( 'theme_location' => 'footer', 'container' => false, 'menu_id' => 'helanak-footer-menu', 'menu_class' => 'helanak-menu', 'fallback_cb' => 'helanak_primary_menu_fallback' ) ); ?></nav>
 		<div class="helanak-footer-identity">
-			<?php
-			$helanak_tagline = helanak_content_text( 'brand_tagline', __( "Life's Sweetest Beginning", 'wp-helanak-kids-theme' ) );
-			// Keep the supplied English lockup; use real text for Persian or an edited slogan.
-			$helanak_text_tagline = 'fa' === helanak_current_lang() || "Life's Sweetest Beginning" !== $helanak_tagline;
-			$helanak_footer_logo = $helanak_text_tagline ? 'helanak-logo-no-tagline.svg' : 'helanak-logo-with-name-and-tagline.svg';
-			?>
 			<a class="helanak-footer-brand" href="<?php echo esc_url( add_query_arg( 'lang', helanak_current_lang(), home_url( '/' ) ) ); ?>" rel="home">
-				<img src="<?php echo esc_url( Helanak_Theme_Branding::asset( $helanak_footer_logo ) ); ?>" width="732" height="<?php echo $helanak_text_tagline ? '508' : '581'; ?>" alt="<?php echo esc_attr( get_bloginfo( 'name' ) ); ?>" loading="lazy" decoding="async">
-				<?php if ( $helanak_text_tagline ) : ?><span class="helanak-footer-brand__tagline"><?php echo esc_html( $helanak_tagline ); ?></span><?php endif; ?>
+				<img src="<?php echo esc_url( Helanak_Theme_Branding::asset( 'helanak-logo-no-tagline.svg' ) ); ?>" width="720" height="494" alt="<?php echo esc_attr( get_bloginfo( 'name' ) ); ?>" loading="lazy" decoding="async">
+				<span class="helanak-footer-brand__tagline"><?php echo esc_html( Helanak_Theme_Branding::tagline() ); ?></span>
 			</a>
+			<div class="helanak-footer-contact">
+				<address class="helanak-footer-contact__address">
+					<span><?php echo nl2br( esc_html( Helanak_Theme_Branding::contact_address() ) ); ?></span>
+				</address>
+				<div class="helanak-footer-contact__links helanak-footer-contact__phone">
+					<a href="<?php echo esc_url( Helanak_Theme_Branding::contact_phone_url() ); ?>"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.4 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg><bdi dir="ltr"><?php echo esc_html( Helanak_Theme_Branding::contact_phone() ); ?></bdi></a>
+					<?php $helanak_instagram_url = Helanak_Theme_Branding::instagram_url(); ?>
+					<?php if ( $helanak_instagram_url ) : ?>
+						<a class="helanak-footer-contact__instagram" href="<?php echo esc_url( $helanak_instagram_url ); ?>" aria-label="<?php esc_attr_e( 'Instagram', 'wp-helanak-kids-theme' ); ?>">
+							<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+						</a>
+					<?php endif; ?>
+				</div>
+			</div>
 			<a class="helanak-enamad" referrerpolicy="origin" target="_blank" rel="noopener" href="https://trustseal.enamad.ir/?id=8602542&amp;Code=mNl62jCD0nm6fYIIYBbwAaKYZnfclC6l">
 				<img referrerpolicy="origin" src="https://trustseal.enamad.ir/logo.aspx?id=8602542&amp;Code=mNl62jCD0nm6fYIIYBbwAaKYZnfclC6l" alt="<?php esc_attr_e( 'E-Namad electronic trust seal', 'wp-helanak-kids-theme' ); ?>" width="125" height="136" loading="lazy" decoding="async" code="mNl62jCD0nm6fYIIYBbwAaKYZnfclC6l">
 			</a>

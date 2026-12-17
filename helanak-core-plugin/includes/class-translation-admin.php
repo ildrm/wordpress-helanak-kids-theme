@@ -164,6 +164,7 @@ class Helanak_Core_Translation_Admin {
 	public static function page(): void {
 		if ( ! current_user_can( 'manage_options' ) ) { return; }
 		echo '<div class="wrap"><h1>' . esc_html__( 'Bilingual content', 'helanak-core' ) . '</h1><p>' . esc_html__( 'Persian uses the standard WordPress fields. Open a product, page, post or taxonomy term to edit its English content. Attribute identifiers and variation values stay unchanged.', 'helanak-core' ) . '</p>';
+		echo '<p><a href="#helanak-interface-copy">' . esc_html__( 'Other text on storefront pages', 'helanak-core' ) . '</a></p>';
 		$posts = get_posts( array( 'post_type' => array( 'product', 'page', 'post' ), 'post_status' => array( 'publish', 'draft' ), 'numberposts' => -1 ) );
 		echo '<details><summary>' . esc_html__( 'Content translation status', 'helanak-core' ) . '</summary><ul>';
 		foreach ( $posts as $post ) { echo '<li><a href="' . esc_url( get_edit_post_link( $post->ID ) ) . '">' . esc_html( $post->post_title ) . '</a> — <span dir="ltr">' . esc_html( get_post_meta( $post->ID, '_helanak_en_title', true ) ?: '—' ) . '</span></li>'; }
@@ -171,14 +172,21 @@ class Helanak_Core_Translation_Admin {
 		settings_fields( 'helanak_translations' );
 		$site = get_option( 'helanak_site_text', array() );
 		echo '<h2>' . esc_html__( 'Storefront text in both languages', 'helanak-core' ) . '</h2><table class="widefat striped"><thead><tr><th>' . esc_html__( 'Text', 'helanak-core' ) . '</th><th>' . esc_html__( 'Persian', 'helanak-core' ) . '</th><th>English</th></tr></thead><tbody>';
-		foreach ( apply_filters( 'helanak_site_text_fields', array() ) as $key => $default ) {
+		$fields = apply_filters( 'helanak_site_text_fields', array() );
+		if ( isset( $fields['copy_ec79bb0af7'] ) ) {
+			$fields = array( 'copy_ec79bb0af7' => $fields['copy_ec79bb0af7'] ) + $fields;
+		}
+		foreach ( $fields as $key => $default ) {
 			$label = $default ? translate( $default, 'wp-helanak-kids-theme' ) : ( 'contact_address' === $key ? __( 'Contact address', 'helanak-core' ) : __( 'Support hours', 'helanak-core' ) );
-			echo '<tr><th>' . esc_html( $label ) . '</th>';
+			if ( 'copy_ec79bb0af7' === $key ) {
+				$label = __( 'Homepage headline', 'helanak-core' );
+			}
+			echo '<tr><th scope="row">' . esc_html( $label ) . '</th>';
 			foreach ( array( 'fa', 'en' ) as $lang ) {
-				switch_to_locale( 'fa' === $lang ? 'fa_IR' : 'en_US' );
+				$switched = switch_to_locale( 'fa' === $lang ? 'fa_IR' : 'en_US' );
 				$fallback = translate( $default, 'wp-helanak-kids-theme' );
-				restore_previous_locale();
-				echo '<td><textarea class="large-text" dir="' . ( 'fa' === $lang ? 'rtl' : 'ltr' ) . '" aria-label="' . esc_attr( $key . ' ' . $lang ) . '" name="helanak_site_text[' . esc_attr( $lang ) . '][' . esc_attr( $key ) . ']" rows="3">' . esc_textarea( $site[ $lang ][ $key ] ?? $fallback ) . '</textarea></td>';
+				if ( $switched ) { restore_previous_locale(); }
+				echo '<td><textarea class="large-text" dir="' . ( 'fa' === $lang ? 'rtl' : 'ltr' ) . '" aria-label="' . esc_attr( $label . ' (' . strtoupper( $lang ) . ')' ) . '" name="helanak_site_text[' . esc_attr( $lang ) . '][' . esc_attr( $key ) . ']" rows="3">' . esc_textarea( $site[ $lang ][ $key ] ?? $fallback ) . '</textarea></td>';
 			}
 			echo '</tr>';
 		}
@@ -190,7 +198,9 @@ class Helanak_Core_Translation_Admin {
 		}
 		echo '</tbody></table>';
 		submit_button();
-		echo '</form></div>';
+		echo '</form>';
+		Helanak_Core_Storefront_Copy::render();
+		echo '</div>';
 	}
 
 	public static function media_fields( array $fields, WP_Post $post ): array {

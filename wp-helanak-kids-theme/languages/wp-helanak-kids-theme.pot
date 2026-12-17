@@ -2,9 +2,9 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: WP Helanak Kids Theme 0.7.15\n"
+"Project-Id-Version: WP Helanak Kids Theme 0.7.24\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/wp-helanak-kids-theme\n"
-"POT-Creation-Date: 2026-12-05T22:57:53+01:00\n"
+"POT-Creation-Date: 2026-12-17T19:40:18+01:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -58,7 +58,7 @@ msgstr ""
 msgid "Search"
 msgstr ""
 
-#: 404.php:36 header.php:35
+#: 404.php:36 header.php:36
 msgid "Search for toys, clothes…"
 msgstr ""
 
@@ -66,35 +66,39 @@ msgstr ""
 msgid "Footer"
 msgstr ""
 
-#: footer.php:19
+#: footer.php:29 inc/class-customizer.php:173
+msgid "Instagram"
+msgstr ""
+
+#: footer.php:36
 msgid "E-Namad electronic trust seal"
 msgstr ""
 
-#: footer.php:22 header.php:20 inc/class-assets.php:124
+#: footer.php:39 header.php:21 inc/class-assets.php:124
 msgid "Pause animations"
 msgstr ""
 
-#: footer.php:23
+#: footer.php:40
 msgid "All rights reserved."
 msgstr ""
 
-#: footer.php:32
+#: footer.php:49
 msgid "Open cart"
 msgstr ""
 
-#: footer.php:37
+#: footer.php:54
 msgid "Your cart"
 msgstr ""
 
-#: footer.php:39 inc/class-assets.php:130
+#: footer.php:56 inc/class-assets.php:130
 msgid "Close"
 msgstr ""
 
-#: footer.php:43
+#: footer.php:60
 msgid "Your cart is napping — nothing in it yet."
 msgstr ""
 
-#: footer.php:44
+#: footer.php:61
 msgid "Start shopping"
 msgstr ""
 
@@ -113,31 +117,39 @@ msgstr ""
 msgid "Little discoveries for every stage of growing up"
 msgstr ""
 
-#: header.php:16
+#: header.php:17
 msgid "Skip to content"
 msgstr ""
 
-#: header.php:31 header.php:50 header.php:51 inc/class-customizer.php:237
+#: header.php:32 header.php:57 header.php:58 inc/class-customizer.php:273
 msgid "Primary"
 msgstr ""
 
-#: header.php:34 header.php:36
+#: header.php:35 header.php:37
 msgid "Search products"
 msgstr ""
 
-#: header.php:38
+#: header.php:39
 msgid "Language"
 msgstr ""
 
-#: header.php:45 inc/class-assets.php:129 woocommerce/archive-product.php:97
+#: header.php:49
+msgid "Account"
+msgstr ""
+
+#: header.php:49
+msgid "Log in"
+msgstr ""
+
+#: header.php:52 inc/class-assets.php:129 woocommerce/archive-product.php:97
 msgid "Wishlist"
 msgstr ""
 
-#: header.php:46
+#: header.php:53
 msgid "Cart"
 msgstr ""
 
-#: header.php:47
+#: header.php:54
 msgid "Menu"
 msgstr ""
 
@@ -243,6 +255,14 @@ msgstr ""
 
 #: inc/class-assets.php:141
 msgid "Reduced motion is respected automatically via prefers-reduced-motion."
+msgstr ""
+
+#: inc/class-branding.php:28 template-parts/section-hero.php:86
+msgid "Life's Sweetest Beginning..."
+msgstr ""
+
+#: inc/class-branding.php:47 inc/class-customizer.php:181
+msgid "No. 93, Jannat 1, Jannat Street, Shirvan, Iran"
 msgstr ""
 
 #: inc/class-compare.php:31 inc/class-quick-view.php:28
@@ -464,167 +484,194 @@ msgid ""
 "Helanak Kids storefront."
 msgstr ""
 
-#: inc/class-customizer.php:150
+#: inc/class-customizer.php:151
 msgid "Homepage & Site Sections"
 msgstr ""
 
-#: inc/class-customizer.php:151
+#: inc/class-customizer.php:152
 msgid "Show or hide entire storefront sections."
 msgstr ""
 
-#: inc/class-customizer.php:158
+#: inc/class-customizer.php:159
 msgid "Product Card Details"
 msgstr ""
 
-#: inc/class-customizer.php:159
+#: inc/class-customizer.php:160
 msgid "Show or hide individual small details on every product card."
 msgstr ""
 
-#: inc/class-customizer.php:168
+#: inc/class-customizer.php:169
 msgid "Public contact details"
 msgstr ""
 
-#: inc/class-customizer.php:168
+#: inc/class-customizer.php:169
 msgid ""
-"Only details entered here are shown publicly. The site administrator email "
-"stays private."
+"Store address and phone appear in the footer and on the contact page. Edit "
+"translated addresses in WooCommerce > Bilingual content. The site "
+"administrator email stays private."
 msgstr ""
 
-#: inc/class-customizer.php:170 page-contact.php:34 page-contact.php:41
+#: inc/class-customizer.php:171 page-contact.php:34 page-contact.php:41
 msgid "Email"
 msgstr ""
 
-#: inc/class-customizer.php:171 page-contact.php:42
+#: inc/class-customizer.php:172 page-contact.php:42
 msgid "Phone"
 msgstr ""
 
-#: inc/class-customizer.php:172 page-contact.php:43
+#: inc/class-customizer.php:176 page-contact.php:43
 msgid "Address"
 msgstr ""
 
-#: inc/class-customizer.php:173 page-contact.php:44
+#: inc/class-customizer.php:177 page-contact.php:44
 msgid "Support hours"
 msgstr ""
 
-#: inc/class-customizer.php:184
+#: inc/class-customizer.php:192
+msgid "Homepage text"
+msgstr ""
+
+#. translators: %s: Link to the bilingual text editor.
+#: inc/class-customizer.php:197
+#, php-format
+msgid "Edit other storefront text in %s."
+msgstr ""
+
+#: inc/class-customizer.php:198
+msgid "WooCommerce → Bilingual content"
+msgstr ""
+
+#: inc/class-customizer.php:204 template-parts/section-hero.php:87
+msgid "Chosen with love to be by your side in life’s most beautiful moments"
+msgstr ""
+
+#: inc/class-customizer.php:212
+msgid "Homepage headline (Persian)"
+msgstr ""
+
+#: inc/class-customizer.php:212
+msgid "Homepage headline (English)"
+msgstr ""
+
+#: inc/class-customizer.php:220
 msgid "Season Engine"
 msgstr ""
 
-#: inc/class-customizer.php:196
+#: inc/class-customizer.php:232
 msgid "Mode"
 msgstr ""
 
-#: inc/class-customizer.php:197
+#: inc/class-customizer.php:233
 msgid ""
 "Automatic derives the season from today's date at the site timezone. Manual "
 "lets you pin one season year-round."
 msgstr ""
 
-#: inc/class-customizer.php:199
+#: inc/class-customizer.php:235
 msgid "Automatic (by date)"
 msgstr ""
 
-#: inc/class-customizer.php:200
+#: inc/class-customizer.php:236
 msgid "Manual"
 msgstr ""
 
-#: inc/class-customizer.php:201
+#: inc/class-customizer.php:237
 msgid "Campaign (season + event layer)"
 msgstr ""
 
-#: inc/class-customizer.php:213
+#: inc/class-customizer.php:249
 msgid "Manual season"
 msgstr ""
 
-#: inc/class-customizer.php:225
+#: inc/class-customizer.php:261
 msgid "Campaign name"
 msgstr ""
 
-#: inc/class-customizer.php:226
+#: inc/class-customizer.php:262
 msgid ""
 "e.g. \"Back to School\", \"Eid\", \"Black Friday\". Layers on top of the "
 "base season as a data-campaign attribute for campaign-specific CSS/banners; "
 "it does not replace the season palette."
 msgstr ""
 
-#: inc/class-customizer.php:232
+#: inc/class-customizer.php:268
 msgid "Colors"
 msgstr ""
 
-#: inc/class-customizer.php:238
+#: inc/class-customizer.php:274
 msgid "Secondary"
 msgstr ""
 
-#: inc/class-customizer.php:239
+#: inc/class-customizer.php:275
 msgid "Accent"
 msgstr ""
 
 #. translators: 1: season label, 2: color token (Primary/Secondary/Accent)
-#: inc/class-customizer.php:256
+#: inc/class-customizer.php:292
 #, php-format
 msgid "%1$s — %2$s"
 msgstr ""
 
 #. translators: %s: token name, e.g. Background
-#: inc/class-customizer.php:279
+#: inc/class-customizer.php:315
 #, php-format
 msgid "Shared — %s"
 msgstr ""
 
-#: inc/class-customizer.php:290
+#: inc/class-customizer.php:326
 msgid "Character Engine"
 msgstr ""
 
-#: inc/class-customizer.php:302
+#: inc/class-customizer.php:338
 msgid "Show mascot characters at all"
 msgstr ""
 
-#: inc/class-customizer.php:303
+#: inc/class-customizer.php:339
 msgid ""
 "Master switch. Turning this off hides every character regardless of the per-"
 "character toggles below."
 msgstr ""
 
-#: inc/class-customizer.php:314
+#: inc/class-customizer.php:350
 msgid "Ambient seasonal particles"
 msgstr ""
 
-#: inc/class-customizer.php:315
+#: inc/class-customizer.php:351
 msgid ""
 "Falling petals/leaves/snow etc. Always off when the visitor has prefers-"
 "reduced-motion enabled, regardless of this setting."
 msgstr ""
 
-#: inc/class-customizer.php:326
+#: inc/class-customizer.php:362
 msgid "Context-aware idle behaviors"
 msgstr ""
 
-#: inc/class-customizer.php:327
+#: inc/class-customizer.php:363
 msgid ""
 "Dog hops on add-to-cart, cat sleeps when idle, a bird flies past on scroll, "
 "etc. (spec section 8.4)."
 msgstr ""
 
-#: inc/class-customizer.php:331
+#: inc/class-customizer.php:367
 msgid "Surprise animal visitors"
 msgstr ""
 
-#: inc/class-customizer.php:331
+#: inc/class-customizer.php:367
 msgid ""
 "A matching animal friend joins the seasonal hero. It never covers shopping "
 "controls."
 msgstr ""
 
-#: inc/class-customizer.php:372
+#: inc/class-customizer.php:408
 msgid "Layout"
 msgstr ""
 
-#: inc/class-customizer.php:384
+#: inc/class-customizer.php:420
 msgid "Content max width (px)"
 msgstr ""
 
 #. translators: %s: sm/md/lg radius key
-#: inc/class-customizer.php:400
+#: inc/class-customizer.php:436
 #, php-format
 msgid "Corner radius — %s (px)"
 msgstr ""
@@ -822,11 +869,11 @@ msgstr ""
 msgid "No active sales right now — check back soon!"
 msgstr ""
 
-#: page.php:49
+#: page.php:50
 msgid "Your little treasures are waiting — almost home!"
 msgstr ""
 
-#: page.php:51
+#: page.php:52
 msgid "Almost there! Just a few details and the fun is on its way."
 msgstr ""
 
@@ -897,14 +944,6 @@ msgstr ""
 
 #: template-parts/section-friends-parade.php:18
 msgid "Surprise me"
-msgstr ""
-
-#: template-parts/section-hero.php:86
-msgid "A little joy for every day"
-msgstr ""
-
-#: template-parts/section-hero.php:87
-msgid "Clothes and toys your kids will actually love"
 msgstr ""
 
 #: template-parts/section-hero.php:88
@@ -1065,19 +1104,11 @@ msgstr ""
 msgid "Add to wishlist"
 msgstr ""
 
-#: inc/content-copy.php:28
+#: inc/content-copy.php:33
 msgid "Helanak | Baby & Kids Store"
 msgstr ""
 
-#: inc/content-copy.php:29
+#: inc/content-copy.php:34
 msgid ""
 "Discover baby clothing, bedding, toys and everyday essentials at Helanak."
-msgstr ""
-
-#: inc/content-copy.php:11
-msgid "Life's Sweetest Beginning..."
-msgstr ""
-
-#: inc/content-copy.php:12
-msgid "Life's Sweetest Beginning"
 msgstr ""

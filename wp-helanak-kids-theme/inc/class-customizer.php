@@ -142,6 +142,7 @@ class Helanak_Theme_Customizer {
 		) );
 
 		self::register_season_section( $wp_customize );
+		self::register_homepage_copy( $wp_customize );
 		self::register_color_section( $wp_customize );
 		self::register_character_section( $wp_customize );
 		self::register_toggle_section(
@@ -165,17 +166,52 @@ class Helanak_Theme_Customizer {
 	}
 
 	private static function register_contact_section( \WP_Customize_Manager $wp_customize ): void {
-		$wp_customize->add_section( 'helanak_contact_details', array( 'title' => __( 'Public contact details', 'wp-helanak-kids-theme' ), 'description' => __( 'Only details entered here are shown publicly. The site administrator email stays private.', 'wp-helanak-kids-theme' ), 'panel' => 'helanak_settings' ) );
+		$wp_customize->add_section( 'helanak_contact_details', array( 'title' => __( 'Public contact details', 'wp-helanak-kids-theme' ), 'description' => __( 'Store address and phone appear in the footer and on the contact page. Edit translated addresses in WooCommerce > Bilingual content. The site administrator email stays private.', 'wp-helanak-kids-theme' ), 'panel' => 'helanak_settings' ) );
 		$fields = array(
 			'email' => array( __( 'Email', 'wp-helanak-kids-theme' ), 'email', 'sanitize_email' ),
 			'phone' => array( __( 'Phone', 'wp-helanak-kids-theme' ), 'text', 'sanitize_text_field' ),
+			'instagram' => array( __( 'Instagram', 'wp-helanak-kids-theme' ), 'url', static function ( $value ) {
+				return is_string( $value ) ? esc_url_raw( $value, array( 'https', 'http' ) ) : '';
+			} ),
 			'address' => array( __( 'Address', 'wp-helanak-kids-theme' ), 'textarea', 'sanitize_textarea_field' ),
 			'hours' => array( __( 'Support hours', 'wp-helanak-kids-theme' ), 'text', 'sanitize_text_field' ),
 		);
 		foreach ( $fields as $key => $field ) {
 			$id = 'helanak_contact_' . $key;
-			$wp_customize->add_setting( $id, array( 'default' => '', 'sanitize_callback' => $field[2], 'transport' => 'refresh' ) );
+			$default = 'phone' === $key ? Helanak_Theme_Branding::DEFAULT_PHONE : ( 'address' === $key ? __( 'No. 93, Jannat 1, Jannat Street, Shirvan, Iran', 'wp-helanak-kids-theme' ) : '' );
+			$wp_customize->add_setting( $id, array( 'default' => $default, 'sanitize_callback' => $field[2], 'transport' => 'refresh' ) );
 			$wp_customize->add_control( $id, array( 'type' => $field[1], 'section' => 'helanak_contact_details', 'label' => $field[0] ) );
+		}
+	}
+
+	private static function register_homepage_copy( \WP_Customize_Manager $wp_customize ): void {
+		if ( ! class_exists( 'Helanak_Core_Content_Translations' ) ) {
+			return;
+		}
+		$wp_customize->add_section( 'helanak_homepage_copy', array(
+			'title' => __( 'Homepage text', 'wp-helanak-kids-theme' ),
+			'panel' => 'helanak_settings',
+			'priority' => 5,
+			'description' => sprintf(
+				/* translators: %s: Link to the bilingual text editor. */
+				__( 'Edit other storefront text in %s.', 'wp-helanak-kids-theme' ),
+				'<a href="' . esc_url( admin_url( 'admin.php?page=helanak-translations' ) ) . '">' . esc_html__( 'WooCommerce → Bilingual content', 'wp-helanak-kids-theme' ) . '</a>'
+			),
+		) );
+		foreach ( array( 'fa' => 'fa_IR', 'en' => 'en_US' ) as $language => $locale ) {
+			$field = 'helanak_site_text[' . $language . '][copy_ec79bb0af7]';
+			$switched = switch_to_locale( $locale );
+			$default = __( 'Chosen with love to be by your side in life’s most beautiful moments', 'wp-helanak-kids-theme' );
+			if ( $switched ) {
+				restore_previous_locale();
+			}
+			$wp_customize->add_setting( $field, array( 'type' => 'option', 'capability' => 'manage_options', 'default' => $default, 'sanitize_callback' => 'sanitize_text_field' ) );
+			$wp_customize->add_control( $field, array(
+				'type' => 'textarea',
+				'section' => 'helanak_homepage_copy',
+				'label' => 'fa' === $language ? __( 'Homepage headline (Persian)', 'wp-helanak-kids-theme' ) : __( 'Homepage headline (English)', 'wp-helanak-kids-theme' ),
+				'input_attrs' => array( 'dir' => 'fa' === $language ? 'rtl' : 'ltr' ),
+			) );
 		}
 	}
 

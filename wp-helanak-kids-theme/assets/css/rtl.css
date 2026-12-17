@@ -17,6 +17,13 @@
 	font-family: 'Vazirmatn', sans-serif;
 }
 
+/* Keep the currency prefix on the left even when sanitized prices omit WooCommerce's bdi. */
+:lang(fa) .woocommerce-Price-amount {
+	direction: ltr;
+	unicode-bidi: isolate;
+	white-space: nowrap;
+}
+
 [dir="rtl"] .helanak-ticker__track {
 	animation-name: scmarquee-rtl;
 }

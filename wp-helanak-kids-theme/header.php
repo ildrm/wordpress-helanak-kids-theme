@@ -4,6 +4,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 $helanak_announcement = helanak_content_text( 'announcement', get_theme_mod( 'helanak_announcement_text', __( 'Little discoveries for every stage of growing up', 'wp-helanak-kids-theme' ) ) );
+$helanak_account_url  = function_exists( 'wc_get_page_permalink' ) ? wc_get_page_permalink( 'myaccount', '' ) : '';
 ?><!DOCTYPE html>
 <html <?php language_attributes(); ?>>
 <head>
@@ -25,7 +26,7 @@ $helanak_announcement = helanak_content_text( 'announcement', get_theme_mod( 'he
 			<?php if ( has_custom_logo() ) : ?>
 				<?php the_custom_logo(); ?>
 			<?php else : ?>
-				<a href="<?php echo esc_url( add_query_arg( 'lang', helanak_current_lang(), home_url( '/' ) ) ); ?>" rel="home" aria-label="<?php echo esc_attr( get_bloginfo( 'name' ) ); ?>"><img class="helanak-logo__symbol" src="<?php echo esc_url( Helanak_Theme_Branding::asset( 'helanak-symbol.svg' ) ); ?>" width="510" height="338" alt="" aria-hidden="true" decoding="async"><span class="helanak-logo__name"><?php echo esc_html( Helanak_Theme_Branding::name() ); ?></span></a>
+				<a href="<?php echo esc_url( add_query_arg( 'lang', helanak_current_lang(), home_url( '/' ) ) ); ?>" rel="home" aria-label="<?php echo esc_attr( get_bloginfo( 'name' ) ); ?>"><img class="helanak-logo__symbol" src="<?php echo esc_url( Helanak_Theme_Branding::asset( 'helanak-symbol.svg' ) ); ?>" width="512" height="375" alt="" aria-hidden="true" decoding="async"><span class="helanak-logo__name"><?php echo esc_html( Helanak_Theme_Branding::name() ); ?></span></a>
 			<?php endif; ?>
 		</div>
 		<nav class="helanak-nav helanak-nav--desktop" aria-label="<?php esc_attr_e( 'Primary', 'wp-helanak-kids-theme' ); ?>"><?php wp_nav_menu( array( 'theme_location' => 'primary', 'container' => false, 'menu_id' => 'helanak-primary-menu', 'menu_class' => 'helanak-menu', 'fallback_cb' => 'helanak_primary_menu_fallback' ) ); ?></nav>
@@ -42,6 +43,12 @@ $helanak_announcement = helanak_content_text( 'announcement', get_theme_mod( 'he
 			<?php endforeach; ?>
 		</div>
 		<div class="helanak-header__icons">
+			<?php if ( $helanak_account_url ) : ?>
+				<a class="helanak-header__icon helanak-header__account" href="<?php echo esc_url( add_query_arg( 'lang', helanak_current_lang(), $helanak_account_url ) ); ?>"<?php if ( is_account_page() && ! is_wc_endpoint_url() ) : ?> aria-current="page"<?php endif; ?>>
+					<svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><circle cx="12" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4.5 20v-1a5.5 5.5 0 0 1 5.5-5.5h4a5.5 5.5 0 0 1 5.5 5.5v1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+					<span><?php echo esc_html( is_user_logged_in() ? __( 'Account', 'wp-helanak-kids-theme' ) : __( 'Log in', 'wp-helanak-kids-theme' ) ); ?></span>
+				</a>
+			<?php endif; ?>
 			<a class="helanak-header__icon" data-helanak-wishlist-nav href="<?php echo esc_url( add_query_arg( array( 'helanak_wishlist' => '0', 'lang' => helanak_current_lang() ), function_exists( 'wc_get_page_permalink' ) ? wc_get_page_permalink( 'shop' ) : home_url( '/' ) ) ); ?>" aria-label="<?php esc_attr_e( 'Wishlist', 'wp-helanak-kids-theme' ); ?>"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path d="M20 5.5a5 5 0 0 0-8 1 5 5 0 0 0-8-1C.5 9.5 5 15 12 20c7-5 11.5-10.5 8-14.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span class="helanak-count" data-helanak-wishlist-count hidden>0</span></a>
 			<a class="helanak-header__icon" data-helanak-cart-toggle aria-haspopup="dialog" aria-expanded="false" aria-controls="helanak-mini-cart-drawer" href="<?php echo esc_url( function_exists( 'wc_get_cart_url' ) ? wc_get_cart_url() : home_url( '/' ) ); ?>" aria-label="<?php esc_attr_e( 'Cart', 'wp-helanak-kids-theme' ); ?>"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path d="M5 8h14l1 12H4L5 8Zm3 0V6a4 4 0 0 1 8 0v2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg><?php echo helanak_cart_count_badge(); // phpcs:ignore WordPress.Security.EscapeOutput -- pre-escaped markup. ?></a>
 			<button type="button" class="helanak-nav-toggle" data-helanak-nav-toggle aria-expanded="false" aria-controls="helanak-mobile-nav" aria-label="<?php esc_attr_e( 'Menu', 'wp-helanak-kids-theme' ); ?>"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>

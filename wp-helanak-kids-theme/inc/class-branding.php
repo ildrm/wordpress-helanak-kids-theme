@@ -5,6 +5,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 class Helanak_Theme_Branding {
+	const DEFAULT_PHONE = '09389962401';
+
 	public static function init(): void {
 		add_filter( 'get_site_icon_url', array( __CLASS__, 'site_icon' ), 10, 3 );
 		add_action( 'wp_head', array( __CLASS__, 'favicon' ), 100 );
@@ -18,7 +20,42 @@ class Helanak_Theme_Branding {
 	}
 
 	public static function asset( string $name ): string {
-		return HELANAK_THEME_URI . '/assets/images/brand/' . $name;
+		return add_query_arg( 'ver', HELANAK_THEME_VERSION, HELANAK_THEME_URI . '/assets/images/brand/' . $name );
+	}
+
+	/** Keep existing editable copy, while upgrading the previous default slogans. */
+	public static function tagline(): string {
+		$default = __( "Life's Sweetest Beginning...", 'wp-helanak-kids-theme' );
+		$value = helanak_content_text( 'brand_tagline', $default );
+		if ( '' === trim( $value ) || in_array( $value, array( "Life's Sweetest Beginning", 'برای شروع قشنگ‌ترین قصه زندگی', 'رای شروع قشنگ‌ترین قصه زندگی' ), true ) ) {
+			return $default;
+		}
+		return $value;
+	}
+
+	public static function contact_phone(): string {
+		$value = get_theme_mod( 'helanak_contact_phone', self::DEFAULT_PHONE );
+		return is_string( $value ) && '' !== trim( $value ) ? trim( $value ) : self::DEFAULT_PHONE;
+	}
+
+	public static function instagram_url(): string {
+		$url = get_theme_mod( 'helanak_contact_instagram', '' );
+		return is_string( $url ) ? esc_url_raw( $url, array( 'https', 'http' ) ) : '';
+	}
+
+	public static function contact_address(): string {
+		$default = __( 'No. 93, Jannat 1, Jannat Street, Shirvan, Iran', 'wp-helanak-kids-theme' );
+		$value = helanak_content_text( 'contact_address', (string) get_theme_mod( 'helanak_contact_address', '' ) );
+		return '' !== trim( $value ) ? $value : $default;
+	}
+
+	public static function contact_phone_url(): string {
+		$phone = strtr( self::contact_phone(), array_combine( preg_split( '//u', '۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩', -1, PREG_SPLIT_NO_EMPTY ), str_split( '01234567890123456789' ) ) );
+		$phone = preg_replace( '/[^0-9+]/', '', $phone );
+		if ( preg_match( '/^09[0-9]{9}$/', $phone ) ) {
+			$phone = '+98' . substr( $phone, 1 );
+		}
+		return 'tel:' . $phone;
 	}
 
 	/** Keep the relevant part of a bilingual configured site name in compact UI. */
