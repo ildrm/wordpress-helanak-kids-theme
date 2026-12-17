@@ -276,15 +276,7 @@ msgstr "پیام خود را با حداکثر ۱۰٬۰۰۰ نویسه وارد 
 msgid "New contact form message"
 msgstr "پیام جدید از فرم تماس"
 
-#: includes/class-quick-edit-prices.php:30
-msgid "Loading variation prices…"
-msgstr "در حال بارگذاری قیمت تنوع‌ها…"
-
-#: includes/class-quick-edit-prices.php:31
-msgid "Prices could not be loaded. Try again."
-msgstr "قیمت‌ها بارگذاری نشدند. دوباره تلاش کنید."
-
-#: includes/class-quick-edit-prices.php:32
+#: includes/class-quick-edit-prices.php:33
 msgid ""
 "This product has no variations. Add its sizes or models in the full product "
 "editor first."
@@ -292,51 +284,26 @@ msgstr ""
 "این محصول هنوز تنوعی ندارد. ابتدا سایزها یا مدل‌های آن را در ویرایش کامل "
 "محصول اضافه کنید."
 
-#: includes/class-quick-edit-prices.php:33
+#: includes/class-quick-edit-prices.php:34
 msgid ""
 "Use the full product editor for products with more than 200 variations."
 msgstr ""
 "برای محصولات دارای بیش از ۲۰۰ تنوع، از ویرایش کامل محصول استفاده کنید."
 
-#: includes/class-quick-edit-prices.php:34
-msgid ""
-"Enter valid prices. The sale price must be lower than the regular price."
-msgstr "قیمت‌های معتبر وارد کنید. قیمت فروش ویژه باید کمتر از قیمت عادی باشد."
-
-#: includes/class-quick-edit-prices.php:41
-msgid "Variation prices"
-msgstr "قیمت تنوع‌ها"
-
-#: includes/class-quick-edit-prices.php:42
-msgid ""
-"Edit prices separately for each size or model. Only edited rows are saved. "
-"Clear the sale price to remove a discount; existing sale dates are kept."
-msgstr ""
-"قیمت هر سایز یا مدل را جداگانه ویرایش کنید. فقط ردیف‌های تغییرکرده ذخیره "
-"می‌شوند. برای حذف تخفیف، قیمت فروش ویژه را پاک کنید؛ تاریخ‌های فعلی فروش "
-"ویژه حفظ می‌شوند."
-
-#: includes/class-quick-edit-prices.php:44
+#: includes/class-quick-edit-prices.php:47
 msgid "Retry"
 msgstr "تلاش دوباره"
 
-#: includes/class-quick-edit-prices.php:48
+#: includes/class-quick-edit-prices.php:51
 msgid "Variation"
 msgstr "تنوع"
 
-#: includes/class-quick-edit-prices.php:100
-#: includes/class-quick-edit-prices.php:117
-#: includes/class-quick-edit-prices.php:124
-#: includes/class-quick-edit-prices.php:147
+#: includes/class-quick-edit-prices.php:120
+#: includes/class-quick-edit-prices.php:199
 msgid "Enter a valid non-negative price."
 msgstr "یک قیمت معتبر و غیرمنفی وارد کنید."
 
-#: includes/class-quick-edit-prices.php:133
-#: includes/class-quick-edit-prices.php:139
-msgid "You cannot edit prices for this product."
-msgstr "اجازه ویرایش قیمت‌های این محصول را ندارید."
-
-#: includes/class-quick-edit-prices.php:142
+#: includes/class-quick-edit-prices.php:189
 msgid ""
 "Prices changed since you opened Quick Edit. Reopen it to load the latest "
 "prices."
@@ -344,17 +311,13 @@ msgstr ""
 "قیمت‌ها پس از باز کردن ویرایش سریع تغییر کرده‌اند. ویرایش سریع را دوباره باز"
 " کنید تا آخرین قیمت‌ها بارگذاری شوند."
 
-#: includes/class-quick-edit-prices.php:150
+#: includes/class-quick-edit-prices.php:202
 msgid "The sale price must be lower than the regular price."
 msgstr "قیمت فروش ویژه باید کمتر از قیمت عادی باشد."
 
-#: includes/class-quick-edit-prices.php:165
+#: includes/class-quick-edit-prices.php:233
 msgid "Your session expired. Refresh the page and try again."
 msgstr "نشست شما منقضی شده است. صفحه را تازه کنید و دوباره تلاش کنید."
-
-#: includes/class-quick-edit-prices.php:170
-msgid "Invalid price data. Reopen Quick Edit and try again."
-msgstr "اطلاعات قیمت معتبر نیست. ویرایش سریع را دوباره باز کنید و تلاش کنید."
 
 #: includes/class-catalog-filters.php:25
 msgid "Category"
@@ -596,6 +559,77 @@ msgstr "ذخیرهٔ متن‌های فروشگاه"
 #: includes/class-translation-admin.php:182
 msgid "Homepage headline"
 msgstr "تیتر اصلی صفحهٔ نخست"
+
+#: includes/class-quick-edit-prices.php:31
+msgid "Loading variation details…"
+msgstr "در حال بارگذاری اطلاعات تنوع‌ها…"
+
+#: includes/class-quick-edit-prices.php:32
+msgid "Variation details could not be loaded. Try again."
+msgstr "اطلاعات تنوع‌ها بارگذاری نشد. دوباره تلاش کنید."
+
+#: includes/class-quick-edit-prices.php:44
+msgid "Variation prices and measurements"
+msgstr "قیمت، وزن و ابعاد تنوع‌ها"
+
+#: includes/class-quick-edit-prices.php:45
+msgid ""
+"Leave weight or a dimension blank to use the main product’s value. Clear the"
+" sale price to remove the discount."
+msgstr ""
+"برای استفاده از مقدار محصول اصلی، فیلد وزن یا ابعاد را خالی بگذارید. برای "
+"حذف تخفیف، قیمت فروش ویژه را پاک کنید."
+
+#: includes/class-quick-edit-prices.php:159
+#: includes/class-quick-edit-prices.php:165
+msgid "You cannot edit variations for this product."
+msgstr "اجازهٔ ویرایش تنوع‌های این محصول را ندارید."
+
+#: includes/class-quick-edit-prices.php:215
+msgid ""
+"Weight or dimensions changed since you opened Quick Edit. Reopen it to load "
+"the latest values."
+msgstr ""
+"وزن یا ابعاد پس از باز کردن ویرایش سریع تغییر کرده‌اند. ویرایش سریع را "
+"دوباره باز کنید تا آخرین مقادیر بارگذاری شوند."
+
+#: includes/class-quick-edit-prices.php:220
+msgid ""
+"Enter a non-negative number for weight and dimensions, or leave the field "
+"blank."
+msgstr "برای وزن و ابعاد عددی نامنفی وارد کنید یا فیلد را خالی بگذارید."
+
+#: includes/class-quick-edit-prices.php:238
+msgid "Invalid variation data. Reopen Quick Edit and try again."
+msgstr ""
+"اطلاعات تنوع‌ها معتبر نیست. ویرایش سریع را دوباره باز کنید و تلاش کنید."
+
+#~ msgid "Loading variation prices…"
+#~ msgstr "در حال بارگذاری قیمت تنوع‌ها…"
+
+#~ msgid "Prices could not be loaded. Try again."
+#~ msgstr "قیمت‌ها بارگذاری نشدند. دوباره تلاش کنید."
+
+#~ msgid ""
+#~ "Enter valid prices. The sale price must be lower than the regular price."
+#~ msgstr "قیمت‌های معتبر وارد کنید. قیمت فروش ویژه باید کمتر از قیمت عادی باشد."
+
+#~ msgid "Variation prices"
+#~ msgstr "قیمت تنوع‌ها"
+
+#~ msgid ""
+#~ "Edit prices separately for each size or model. Only edited rows are saved. "
+#~ "Clear the sale price to remove a discount; existing sale dates are kept."
+#~ msgstr ""
+#~ "قیمت هر سایز یا مدل را جداگانه ویرایش کنید. فقط ردیف‌های تغییرکرده ذخیره "
+#~ "می‌شوند. برای حذف تخفیف، قیمت فروش ویژه را پاک کنید؛ تاریخ‌های فعلی فروش "
+#~ "ویژه حفظ می‌شوند."
+
+#~ msgid "You cannot edit prices for this product."
+#~ msgstr "اجازه ویرایش قیمت‌های این محصول را ندارید."
+
+#~ msgid "Invalid price data. Reopen Quick Edit and try again."
+#~ msgstr "اطلاعات قیمت معتبر نیست. ویرایش سریع را دوباره باز کنید و تلاش کنید."
 
 #~ msgid "Limited"
 #~ msgstr "محدود"

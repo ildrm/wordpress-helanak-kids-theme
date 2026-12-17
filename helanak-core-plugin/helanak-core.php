@@ -3,7 +3,7 @@
  * Plugin Name: Helanak Core
  * Plugin URI: https://helanak.com
  * Description: Store data and rules for Helanak Kids: age ranges, product safety, badges, languages, shipping eligibility, store forms, image optimization, and WooCommerce HPOS compatibility. Storefront presentation belongs to the Helanak theme.
- * Version: 0.4.7
+ * Version: 0.4.10
  * Requires at least: 6.5
  * Requires PHP: 8.1
  * Author: Helanak
@@ -18,7 +18,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'HELANAK_CORE_VERSION', '0.4.7' );
+define( 'HELANAK_CORE_VERSION', '0.4.10' );
 define( 'HELANAK_CORE_DIR', plugin_dir_path( __FILE__ ) );
 define( 'HELANAK_CORE_URL', plugin_dir_url( __FILE__ ) );
 define( 'HELANAK_CORE_FILE', __FILE__ );
@@ -72,6 +72,23 @@ function helanak_core_init(): void {
 	}
 }
 add_action( 'plugins_loaded', 'helanak_core_init' );
+
+/** Suppress the Mellat gateway's dashboard promotion. */
+function helanak_core_remove_mellat_promotion(): void {
+	remove_action( 'admin_notices', 'pwmellat_activation_notice' );
+}
+add_action( 'admin_init', 'helanak_core_remove_mellat_promotion' );
+
+/** Strip the duplicate promotion embedded in the Mellat settings description. */
+function helanak_core_filter_mellat_method_description( $description, $gateway ) {
+	if ( 'bankmellat' !== $gateway->id ) {
+		return $description;
+	}
+
+	$promotion = '~<div class="notice notice-success">\s*<h3>نسخه حرفه ای درگاه پرداخت ملت ووکامرس منتشر شد</h3>.*?</div>~s';
+	return trim( preg_replace( $promotion, '', $description ) ?? $description );
+}
+add_filter( 'woocommerce_gateway_method_description', 'helanak_core_filter_mellat_method_description', 10, 2 );
 
 Helanak_Core_Language_Switcher::init();
 Helanak_Core_HPOS_Compat::init();

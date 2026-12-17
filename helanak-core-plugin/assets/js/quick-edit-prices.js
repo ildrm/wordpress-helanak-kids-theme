@@ -28,21 +28,33 @@
 					return;
 				}
 				var rows = response.data.rows;
+				var $tbody = $panel.find('tbody');
+				var columns = $panel.find('thead [data-helanak-field]').map(function () {
+					var $heading = $(this);
+					var field = $heading.attr('data-helanak-field');
+					var headingId = 'helanak-' + field + '-heading-' + id;
+					$heading.attr('id', headingId);
+					return { field: field, headingId: headingId, label: $heading.text() };
+				}).get();
 				$panel.find('.helanak-quick-prices-status').text(rows.length ? '' : helanakQuickPrices.empty);
 				$.each(rows, function (index, item) {
-					var $tr = $('<tr>').attr('data-helanak-variation', item.id).data('original', item.original);
-					$('<th scope="row">').attr('id', 'helanak-variation-label-' + item.id).text(item.label + ' (#' + item.id + ')').appendTo($tr);
-					$.each(['regular', 'sale'], function (position, field) {
-						var $cell = $('<td>').attr('data-label', $panel.find('thead th').eq(position + 1).text()).appendTo($tr);
-						$('<input type="text" inputmode="decimal" autocomplete="off" dir="ltr">')
-							.attr('data-helanak-price', field)
-							.attr('aria-labelledby', 'helanak-' + field + '-heading-' + id + ' helanak-variation-label-' + item.id)
-							.attr('maxlength', '32').val(item[field]).data('initial', item[field]).appendTo($cell);
+					var rowLabelId = 'helanak-variation-label-' + item.id;
+					var $tr = $('<tr>').attr('data-helanak-variation', item.id).data({
+						original: item.original,
+						measurementsOriginal: item.measurements_original
 					});
-					$tr.appendTo($panel.find('tbody'));
+					$('<th scope="row">').attr('id', rowLabelId).text(item.label + ' (#' + item.id + ')').appendTo($tr);
+					$.each(columns, function (position, column) {
+						var value = item[column.field];
+						var $cell = $('<td>').appendTo($tr);
+						$('<span class="helanak-quick-prices-label" aria-hidden="true">').text(column.label).appendTo($cell);
+						$('<input type="text" inputmode="decimal" autocomplete="off" dir="ltr">')
+							.attr('data-helanak-field', column.field)
+							.attr('aria-labelledby', column.headingId + ' ' + rowLabelId)
+							.attr('maxlength', '32').val(value).data('initial', value).appendTo($cell);
+					});
+					$tr.appendTo($tbody);
 				});
-				$panel.find('thead th').eq(1).attr('id', 'helanak-regular-heading-' + id);
-				$panel.find('thead th').eq(2).attr('id', 'helanak-sale-heading-' + id);
 			}).fail(function (xhr, status) {
 				if (status === 'abort' || current !== sequence || !$.contains(document, $row[0])) { return; }
 				$panel.find('.helanak-quick-prices-status').text(xhr.responseJSON && xhr.responseJSON.data && xhr.responseJSON.data.limit ? helanakQuickPrices.limit : helanakQuickPrices.failed);
@@ -65,11 +77,17 @@
 			var changes = {};
 			$panel.find('tbody tr').each(function () {
 				var $tr = $(this);
-				var $regular = $tr.find('[data-helanak-price="regular"]');
-				var $sale = $tr.find('[data-helanak-price="sale"]');
-				if ($regular.val() !== $regular.data('initial') || $sale.val() !== $sale.data('initial')) {
-					changes[$tr.attr('data-helanak-variation')] = { regular: $regular.val(), sale: $sale.val(), original: $tr.data('original') };
-				}
+				var edited = {};
+				$tr.find('input[data-helanak-field]').each(function () {
+					var $input = $(this);
+					if ($input.val() !== $input.data('initial')) {
+						edited[$input.attr('data-helanak-field')] = $input.val();
+					}
+				});
+				if ($.isEmptyObject(edited)) { return; }
+				edited.original = $tr.data('original');
+				edited.measurements_original = $tr.data('measurementsOriginal');
+				changes[$tr.attr('data-helanak-variation')] = edited;
 			});
 			$panel.find('[name="helanak_variation_prices"]').val(JSON.stringify(changes));
 			return nativeSave.apply(this, arguments);
